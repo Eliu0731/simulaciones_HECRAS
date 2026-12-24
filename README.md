@@ -22,6 +22,13 @@ Dos modelos 2D de lluvia directa sobre malla, listos para volver a correr en HEC
 
 En el Paña Paña las áreas cuentan solo la cuenca del arroyo. En el Lebrón cuentan todo el dominio modelado.
 
+## Visores interactivos
+
+- [`visores/arroyo_pana_pana.html`](visores/arroyo_pana_pana.html)
+- [`visores/arroyo_lebron.html`](visores/arroyo_lebron.html)
+
+Muestran la crecida cuadro por cuadro, cambian entre las dos lluvias y dan el calado de cualquier punto. Descarga el archivo (botón **Download raw file** en GitHub) y ábrelo en el navegador; no necesita HEC-RAS ni instalación.
+
 ## Cómo reproducirlas
 
 Necesitas Windows, [HEC-RAS 7.0](https://www.hec.usace.army.mil/software/hec-ras/) y Python 3.10 o posterior.
@@ -66,6 +73,7 @@ Parten del MDT original y de `datos/dominio.json`, escriben en `<caso>/reconstru
 | `arroyo_*/datos` | MDT original y corregido, cauce, dominio y cuenca |
 | `arroyo_*/modelo` | Proyecto de HEC-RAS: geometría, lluvias, planes, terreno y rugosidad |
 | `arroyo_*/resultados` | Calado y velocidad máximos (GeoTIFF de 5 m), manchas (SHP con `area_m2`), mapa y `resumen.json` |
+| `visores` | Un visor interactivo por arroyo, cada uno en un solo archivo HTML |
 | `scripts` | Los cinco pasos y `casos.py`, con los parámetros |
 
 Los `.p01.hdf` y `.p02.hdf` completos no están porque superan o rozan el límite de 100 MB por archivo de GitHub. Se regeneran al correr. Coordenadas: WGS 84 / UTM 19N.
@@ -103,7 +111,13 @@ Con 177 mm, el modelo inunda la autopista Duarte en el km 18 y Nuevo Amanecer, e
 - Cobertura: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0.
 - Cauces: INDRHI (Lebrón) y capa nacional de hidrografía (Paña Paña).
 - Lluvia: [ONAMET, normales 1971–2000](https://agricultura.gob.do/wp-content/uploads/2018/10/NORMAL-1971-a-2000-de-75-estaciones-ONAMET.pdf); [INDOMET, La Guáyiga](https://inmobiliario.do/lluvias-caidas-desde-la-madrugada-de-este-martes-se-igualan-al-diluvio-del-04-de-noviembre-2022-afirma-gloria-ceballos/); [INDOMET, máximos por estación](https://n.com.do/2026/04/08/lluvias-santo-domingo-sectores-afectados-acumulados-record/).
-- Imagen de fondo de los mapas `mapa_inundacion_*.png`: Google Satellite.
+- Imagen de fondo de los mapas `mapa_inundacion_*.png` y de los visores: Google Satellite.
+
+## Licencia
+
+[MIT](LICENSE). Cubre los scripts, los modelos, los resultados y los visores de este repositorio.
+
+Los datos de terceros conservan sus propias condiciones: GEM-15 y ESA WorldCover son CC BY 4.0 y exigen mantener su atribución, y la imagen de Google Satellite pertenece a Google y a sus proveedores.
 
 ## Autor
 
