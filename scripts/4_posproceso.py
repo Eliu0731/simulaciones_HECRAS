@@ -44,9 +44,14 @@ def nivel(caso, centros, ws, mojada, X, Y, dentro):
     return W
 
 
-def main(nombre):
+def main(nombre, planes=None, hdf=None, res=None):
+    """`planes`, `hdf` (plan -> ruta) y `res` permiten procesar corridas hechas en otra carpeta (Colab)."""
     caso = leer_caso(nombre)
-    base, res = caso["carpeta"], caso["carpeta"] / "resultados"
+    base = caso["carpeta"]
+    planes = planes or caso["planes"]
+    hdf = hdf or {p: base / "modelo" / f"{caso['proyecto']}.p{p}.hdf" for p in planes}
+    res = res or base / "resultados"
+    res.mkdir(parents=True, exist_ok=True)
     dom = json.load(open(base / "datos" / "dominio.json"))
     mdt = rasterio.open(base / "datos" / "MDT_corregido_15m.tif")
     lc = rasterio.open(base / "modelo" / "LandCover" / "LandCover.tif")
@@ -64,8 +69,8 @@ def main(nombre):
     perfil = dict(driver="GTiff", width=nx, height=ny, count=1, dtype="float32", crs=mdt.crs, transform=T, nodata=0,
                   compress="lzw")
     resumen = {}
-    for plan, (titulo, lluvia, etiqueta) in caso["planes"].items():
-        with h5py.File(base / "modelo" / f"{caso['proyecto']}.p{plan}.hdf", "r") as h:
+    for plan, (titulo, lluvia, etiqueta) in planes.items():
+        with h5py.File(hdf[plan], "r") as h:
             g = h[f"Geometry/2D Flow Areas/{caso['area2d']}"]
             n = int(h["Geometry/2D Flow Areas/Attributes"]["Cell Count"][0])
             centros, fondo = g["Cells Center Coordinate"][:n], g["Cells Minimum Elevation"][:n]
@@ -104,9 +109,11 @@ def main(nombre):
             lluvia_mm=lluvia, caudal_pico_m3s=round(float(q.max()), 2), hora_pico=round(q.argmax() / 6, 2),
             area_con_agua_m2=m2(cl > 0), area_05m_o_mas_m2=m2(cl > 1), construido_05m_o_mas_m2=m2((cl > 1) & (cob == 3)),
             calado_max_m=round(float(cal[contar].max()), 2), caudal_salida_m3s=[round(float(i), 1) for i in q])
-        print(f"{titulo}: pico {q.max():.1f} m3/s; {m2(cl > 0):,} m2 con agua; {m2(cl > 1):,} m2 con 0.5 m o más "
-              f"(publicado: {caso['esperado'][plan][1]:,})")
-    json.dump(resumen, open(res / "resumen.json", "w"), indent=1)
+        nota = f" (publicado: {caso['esperado'][plan][1]:,})" if caso["planes"].get(plan) == planes[plan] else ""
+        print(f"{titulo}: pico {q.max():.1f} m3/s; {m2(cl > 0):,} m2 con agua; {m2(cl > 1):,} m2 con 0.5 m o más{nota}")
+    with open(res / "resumen.json", "w") as f:
+        json.dump(resumen, f, indent=1)
+    return resumen
 
 
 if __name__ == "__main__":

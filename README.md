@@ -1,5 +1,7 @@
 # Simulaciones de inundación en HEC-RAS
 
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Eliu0731/simulaciones_HECRAS/blob/main/simulacion_colab.ipynb)
+
 Dos modelos 2D de lluvia directa sobre malla, listos para volver a correr en HEC-RAS 7.0:
 
 1. **Arroyo Paña Paña**, Hato Mayor del Rey.
@@ -29,7 +31,20 @@ En el Paña Paña las áreas cuentan solo la cuenca del arroyo. En el Lebrón cu
 
 Muestran la crecida cuadro por cuadro, cambian entre las dos lluvias y dan el calado de cualquier punto. Descarga el archivo (botón **Download raw file** en GitHub) y ábrelo en el navegador; no necesita HEC-RAS ni instalación.
 
-## Cómo reproducirlas
+## Correr en Google Colab
+
+Abre [`simulacion_colab.ipynb`](https://colab.research.google.com/github/Eliu0731/simulaciones_HECRAS/blob/main/simulacion_colab.ipynb), ejecuta los dos pasos y usa el panel. No necesitas Windows ni instalar HEC-RAS.
+
+- **Lluvia:** las publicadas u otra cantidad entre 30 y 600 mm.
+- **Capas del mapa:** pueblos, picos, montañas y ríos. Todas las alturas se leen del MDT.
+- **Resultado:** caudal pico, áreas en m², mapa y descarga de los GeoTIFF y SHP. Con las lluvias publicadas, dice si el caudal coincide.
+- **Tiempo de cálculo:** unos 7 minutos el Paña Paña y 27 el Lebrón, medidos en Linux con 2 núcleos. En Colab puede variar.
+
+El cuaderno descarga el motor oficial de HEC-RAS 7.0 para Linux desde el sitio de HEC; este repositorio no lo redistribuye. Usa la malla y el terreno ya calculados: para cambiarlos hace falta Windows.
+
+En una computadora con Linux: `sudo apt-get install msitools` y `python scripts/correr_linux.py pana 02`. Requiere Python 3.11 o posterior.
+
+## Reproducirlas en Windows
 
 Necesitas Windows, [HEC-RAS 7.0](https://www.hec.usace.army.mil/software/hec-ras/) y Python 3.10 o posterior.
 
@@ -74,7 +89,9 @@ Parten del MDT original y de `datos/dominio.json`, escriben en `<caso>/reconstru
 | `arroyo_*/modelo` | Proyecto de HEC-RAS: geometría, lluvias, planes, terreno y rugosidad |
 | `arroyo_*/resultados` | Calado y velocidad máximos (GeoTIFF de 5 m), manchas (SHP con `area_m2`), mapa y `resumen.json` |
 | `visores` | Un visor interactivo por arroyo, cada uno en un solo archivo HTML |
-| `scripts` | Los cinco pasos y `casos.py`, con los parámetros |
+| `arroyo_*/modelo/linux` | Condiciones de cada plan para el motor de Linux |
+| `simulacion_colab.ipynb` | Panel para correr las simulaciones en Google Colab |
+| `scripts` | Los cinco pasos, `correr_linux.py` y `casos.py`, con los parámetros |
 
 Los `.p01.hdf` y `.p02.hdf` completos no están porque superan o rozan el límite de 100 MB por archivo de GitHub. Se regeneran al correr. Coordenadas: WGS 84 / UTM 19N.
 
@@ -110,6 +127,7 @@ Con 177 mm, el modelo inunda la autopista Duarte en el km 18 y Nuevo Amanecer, e
 - MDT: GEM-15, Google Research. *This dataset is produced by Google.* [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Modificado como se describe arriba.
 - Cobertura: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0.
 - Cauces: INDRHI (Lebrón) y capa nacional de hidrografía (Paña Paña).
+- Nombres y posiciones de pueblos y montañas: [GeoNames](https://www.geonames.org/), CC BY 4.0. La posición de Pedro Brand se corrigió. Ríos: INDRHI. Alturas: MDT.
 - Lluvia: [ONAMET, normales 1971–2000](https://agricultura.gob.do/wp-content/uploads/2018/10/NORMAL-1971-a-2000-de-75-estaciones-ONAMET.pdf); [INDOMET, La Guáyiga](https://inmobiliario.do/lluvias-caidas-desde-la-madrugada-de-este-martes-se-igualan-al-diluvio-del-04-de-noviembre-2022-afirma-gloria-ceballos/); [INDOMET, máximos por estación](https://n.com.do/2026/04/08/lluvias-santo-domingo-sectores-afectados-acumulados-record/).
 - Imagen de fondo de los mapas `mapa_inundacion_*.png` y de los visores: Google Satellite.
 
@@ -117,7 +135,7 @@ Con 177 mm, el modelo inunda la autopista Duarte en el km 18 y Nuevo Amanecer, e
 
 [MIT](LICENSE). Cubre los scripts, los modelos, los resultados y los visores de este repositorio.
 
-Los datos de terceros conservan sus propias condiciones: GEM-15 y ESA WorldCover son CC BY 4.0 y exigen mantener su atribución, y la imagen de Google Satellite pertenece a Google y a sus proveedores.
+Los datos de terceros conservan sus propias condiciones: GEM-15, ESA WorldCover y GeoNames son CC BY 4.0 y exigen mantener su atribución, y la imagen de Google Satellite pertenece a Google y a sus proveedores. `scripts/terceros/extraer_instalador.py` viene de [ras-commander](https://github.com/gpt-cmdr/ras-commander), también MIT; su aviso está en el archivo.
 
 ## Autor
 
