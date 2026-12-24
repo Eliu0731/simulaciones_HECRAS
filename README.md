@@ -31,13 +31,21 @@ En el Paña Paña las áreas cuentan solo la cuenca del arroyo. En el Lebrón cu
 
 Muestran la crecida cuadro por cuadro, cambian entre las dos lluvias y dan el calado de cualquier punto. Descarga el archivo (botón **Download raw file** en GitHub) y ábrelo en el navegador; no necesita HEC-RAS ni instalación.
 
+## Videos
+
+| Paña Paña | Lebrón |
+|---|---|
+| [237.3 mm](arroyo_pana_pana/resultados/video_pana_record237.mp4) · [150 mm](arroyo_pana_pana/resultados/video_pana_P150.mp4) | [177 mm](arroyo_lebron/resultados/video_lebron_177mm.mp4) · [314 mm](arroyo_lebron/resultados/video_lebron_314mm.mp4) |
+
+Son MP4 de unos 20 segundos, con un cuadro cada 10 minutos simulados. También se descargan desde los visores y desde Colab. Para rehacerlos: `python scripts/6_video.py lebron pueblos` (necesita ffmpeg, no HEC-RAS).
+
 ## Correr en Google Colab
 
 Abre [`simulacion_colab.ipynb`](https://colab.research.google.com/github/Eliu0731/simulaciones_HECRAS/blob/main/simulacion_colab.ipynb), ejecuta los dos pasos y usa el panel. No necesitas Windows ni instalar HEC-RAS.
 
 - **Lluvia:** las publicadas u otra cantidad entre 30 y 600 mm.
 - **Capas del mapa:** pueblos, picos, montañas y ríos. Todas las alturas se leen del MDT.
-- **Resultado:** caudal pico, áreas en m², mapa y descarga de los GeoTIFF y SHP. Con las lluvias publicadas, dice si el caudal coincide.
+- **Resultado:** caudal pico, áreas en m², mapa, video MP4 y descarga de los GeoTIFF y SHP. Con las lluvias publicadas, dice si el caudal coincide.
 - **Tiempo de cálculo:** unos 7 minutos el Paña Paña y 27 el Lebrón, medidos en Linux con 2 núcleos. En Colab puede variar.
 
 El cuaderno descarga el motor oficial de HEC-RAS 7.0 para Linux desde el sitio de HEC; este repositorio no lo redistribuye. Usa la malla y el terreno ya calculados: para cambiarlos hace falta Windows.
@@ -87,11 +95,11 @@ Parten del MDT original y de `datos/dominio.json`, escriben en `<caso>/reconstru
 |---|---|
 | `arroyo_*/datos` | MDT original y corregido, cauce, dominio y cuenca |
 | `arroyo_*/modelo` | Proyecto de HEC-RAS: geometría, lluvias, planes, terreno y rugosidad |
-| `arroyo_*/resultados` | Calado y velocidad máximos (GeoTIFF de 5 m), manchas (SHP con `area_m2`), mapa y `resumen.json` |
+| `arroyo_*/resultados` | Calado y velocidad máximos (GeoTIFF de 5 m), manchas (SHP con `area_m2`), mapa, videos MP4 y `resumen.json` |
 | `visores` | Un visor interactivo por arroyo, cada uno en un solo archivo HTML |
 | `arroyo_*/modelo/linux` | Condiciones de cada plan para el motor de Linux |
 | `simulacion_colab.ipynb` | Panel para correr las simulaciones en Google Colab |
-| `scripts` | Los cinco pasos, `correr_linux.py` y `casos.py`, con los parámetros |
+| `scripts` | Los seis pasos, `correr_linux.py` y `casos.py`, con los parámetros |
 
 Los `.p01.hdf` y `.p02.hdf` completos no están porque superan o rozan el límite de 100 MB por archivo de GitHub. Se regeneran al correr. Coordenadas: WGS 84 / UTM 19N.
 
@@ -129,7 +137,7 @@ Con 177 mm, el modelo inunda la autopista Duarte en el km 18 y Nuevo Amanecer, e
 - Cauces: INDRHI (Lebrón) y capa nacional de hidrografía (Paña Paña).
 - Nombres y posiciones de pueblos y montañas: [GeoNames](https://www.geonames.org/), CC BY 4.0. La posición de Pedro Brand se corrigió. Ríos: INDRHI. Alturas: MDT.
 - Lluvia: [ONAMET, normales 1971–2000](https://agricultura.gob.do/wp-content/uploads/2018/10/NORMAL-1971-a-2000-de-75-estaciones-ONAMET.pdf); [INDOMET, La Guáyiga](https://inmobiliario.do/lluvias-caidas-desde-la-madrugada-de-este-martes-se-igualan-al-diluvio-del-04-de-noviembre-2022-afirma-gloria-ceballos/); [INDOMET, máximos por estación](https://n.com.do/2026/04/08/lluvias-santo-domingo-sectores-afectados-acumulados-record/).
-- Imagen de fondo de los mapas `mapa_inundacion_*.png` y de los visores: Google Satellite.
+- Imagen de fondo de los mapas `mapa_inundacion_*.png`, de los videos y de los visores: Google Satellite.
 
 ## Licencia
 
