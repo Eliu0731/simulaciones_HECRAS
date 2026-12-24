@@ -1,0 +1,6 @@
+# Los archivos de texto de HEC-RAS necesitan fin de línea de Windows tal como están
+arroyo_*/modelo/** -text
+*.shp binary
+*.dbf binary
+*.tif binary
+*.hdf binary

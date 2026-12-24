@@ -1,0 +1,110 @@
+# Simulaciones de inundación en HEC-RAS
+
+Dos modelos 2D de lluvia directa sobre malla, listos para volver a correr en HEC-RAS 7.0:
+
+1. **Arroyo Paña Paña**, Hato Mayor del Rey.
+2. **Arroyo Lebrón**, Los Alcarrizos, La Guáyiga y Pedro Brand: inundación del 8 de abril de 2026.
+
+> **Resultados preliminares, sin calibrar.** Sirven para ver dónde se acumula el agua. No deben usarse para diseñar obras ni para decidir sobre viviendas.
+
+| Paña Paña | Lebrón |
+|---|---|
+| ![Mapa del Paña Paña](arroyo_pana_pana/resultados/mapa_inundacion_pana_pana.png) | ![Mapa del Lebrón](arroyo_lebron/resultados/mapa_inundacion_arroyo_lebron.png) |
+
+## Resultados
+
+| Caso | Lluvia | Caudal pico a la salida | Área con agua (0.15 m o más) | Área con 0.5 m o más |
+|---|---|---|---|---|
+| Paña Paña, plan 01 | 237.3 mm en 24 h | 119 m³/s | 1,828,000 m² | 903,000 m² |
+| Paña Paña, plan 02 | 150 mm en 24 h | 46 m³/s | 1,043,000 m² | 492,000 m² |
+| Lebrón, plan 01 | 177 mm | 159 m³/s | 4,086,000 m² | 2,862,000 m² |
+| Lebrón, plan 02 | 314 mm | 434 m³/s | 5,480,000 m² | 4,118,000 m² |
+
+En el Paña Paña las áreas cuentan solo la cuenca del arroyo. En el Lebrón cuentan todo el dominio modelado.
+
+## Cómo reproducirlas
+
+Necesitas Windows, [HEC-RAS 7.0](https://www.hec.usace.army.mil/software/hec-ras/) y Python 3.10 o posterior.
+
+```
+git clone https://github.com/Eliu0731/simulaciones_HECRAS.git
+cd simulaciones_HECRAS
+pip install -r requirements.txt
+python scripts/3_correr.py pana --rehacer-geometria
+python scripts/4_posproceso.py pana
+python scripts/5_mapa.py pana
+```
+
+Para el Lebrón, cambia `pana` por `lebron`. Para un solo plan: `python scripts/3_correr.py lebron 01`.
+
+Usa `--rehacer-geometria` la primera vez y siempre que cambies el terreno, la malla o la cobertura.
+
+`3_correr.py` corre HEC-RAS, compara el caudal pico con el publicado y dice si coincide. Cada plan tarda entre 15 minutos y algo más de una hora.
+
+También puedes abrir `arroyo_pana_pana/modelo/PanaPana2D.prj` o `arroyo_lebron/modelo/arroyo_lebron.prj` en HEC-RAS y usar **Run → Unsteady Flow Analysis → Compute**.
+
+### Antes de correr
+
+- **Ruta sin tildes ni eñes.** Clona el repositorio en una carpeta como `C:\hecras`.
+- **Deja las fechas en octubre.** Con Windows en español, HEC-RAS escribe `ene` o `abr` y su motor falla con `Error in the time window`. Por eso la tormenta del 8 de abril aparece como 8 de octubre.
+- **No borres los `.g01.hdf`.** Guardan la asociación con el terreno y la rugosidad.
+- **No cierres la ventana de cálculo** que abre HEC-RAS: eso detiene la corrida.
+
+### Reconstruir los modelos desde los datos
+
+```
+python scripts/1_corregir_mdt.py lebron
+python scripts/2_construir_modelo.py lebron
+```
+
+Parten del MDT original y de `datos/dominio.json`, escriben en `<caso>/reconstruido/` y comparan con lo publicado.
+
+## Qué hay en cada carpeta
+
+| Carpeta | Contenido |
+|---|---|
+| `arroyo_*/datos` | MDT original y corregido, cauce, dominio y cuenca |
+| `arroyo_*/modelo` | Proyecto de HEC-RAS: geometría, lluvias, planes, terreno y rugosidad |
+| `arroyo_*/resultados` | Calado y velocidad máximos (GeoTIFF de 5 m), manchas (SHP con `area_m2`), mapa y `resumen.json` |
+| `scripts` | Los cinco pasos y `casos.py`, con los parámetros |
+
+Los `.p01.hdf` y `.p02.hdf` completos no están porque superan o rozan el límite de 100 MB por archivo de GitHub. Se regeneran al correr. Coordenadas: WGS 84 / UTM 19N.
+
+## Método
+
+- **Modelo:** 2D, onda difusiva, celdas de 20 m y paso de 10 s. Paña Paña tiene 33,588 celdas y simula 36 h; Lebrón, 90,313 celdas y 24 h.
+- **Terreno:** GEM-15 confunde las copas del bosque de galería con el suelo y crea represas falsas. En ambos casos se abrió el cauce donde el MDT bloqueaba el agua. En el Lebrón, además, se grabó el cauce de INDRHI en el tramo final, porque el MDT mandaba el agua por Palmarejo.
+- **Infiltración:** número de curva con suelos supuestos del grupo C. Paña Paña usa CN 79.4 y el Lebrón CN 90.4, por suelo húmedo. Los archivos `.u01` y `.u02` contienen la lluvia **neta**, ya descontada la infiltración.
+- **Rugosidad (n de Manning):** pasto 0.045, cultivo 0.05, arbolado 0.10, construido 0.10, arbusto 0.07, humedal 0.07, suelo desnudo 0.03, agua 0.035.
+- **Salida:** profundidad normal, con pendiente 0.00422 en el Paña Paña y 0.002 en el Lebrón.
+
+### Lluvia
+
+- **Paña Paña, 237.3 mm:** récord de 24 h de la estación Hato Mayor (ONAMET, normales 1971–2000), con distribución SCS tipo III.
+- **Paña Paña, 150 mm:** escenario de comparación, sin periodo de retorno comprobado.
+- **Lebrón, 177 mm:** acumulado de INDOMET en La Guáyiga hasta las 8:30 a. m. del 8 de abril de 2026.
+- **Lebrón, 314 mm:** valor más alto por estación publicado ese día en el Gran Santo Domingo (Ensanche Julieta).
+- **El reparto por horas del Lebrón es supuesto.** Se basa en que la lluvia se concentró entre la 1 y las 6 a. m.
+
+### Comprobación del 8 de abril
+
+Con 177 mm, el modelo inunda la autopista Duarte en el km 18 y Nuevo Amanecer, en la confluencia con la cañada. Son sitios que la prensa y las autoridades reportaron inundados. No hay marcas de agua para comprobar el calado.
+
+## Limitaciones
+
+- No incluye puentes, alcantarillas ni drenaje pluvial.
+- No incluye la crecida del río Isabela ni la del cauce vecino al Paña Paña.
+- El MDT de 15 m no resuelve la forma real del cauce.
+- Lo más dudoso es lo que depende del cauce corregido: el ensanche al sur de Hato Mayor y el tramo del Lebrón entre el km 18 y el río Isabela.
+
+## Fuentes
+
+- MDT: GEM-15, Google Research. *This dataset is produced by Google.* [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Modificado como se describe arriba.
+- Cobertura: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0.
+- Cauces: INDRHI (Lebrón) y capa nacional de hidrografía (Paña Paña).
+- Lluvia: [ONAMET, normales 1971–2000](https://agricultura.gob.do/wp-content/uploads/2018/10/NORMAL-1971-a-2000-de-75-estaciones-ONAMET.pdf); [INDOMET, La Guáyiga](https://inmobiliario.do/lluvias-caidas-desde-la-madrugada-de-este-martes-se-igualan-al-diluvio-del-04-de-noviembre-2022-afirma-gloria-ceballos/); [INDOMET, máximos por estación](https://n.com.do/2026/04/08/lluvias-santo-domingo-sectores-afectados-acumulados-record/).
+- Imagen de fondo de los mapas `mapa_inundacion_*.png`: Google Satellite.
+
+## Autor
+
+@elisaurysuárez

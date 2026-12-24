@@ -1,0 +1,16 @@
+# Resultados completos de HEC-RAS: 80-180 MB por corrida. Se regeneran con scripts/3_correr.py
+*.p[0-9][0-9].hdf
+*.tmp.hdf
+*.u[0-9][0-9].hdf
+*.b[0-9][0-9]
+*.bco[0-9][0-9]
+*.x[0-9][0-9]
+*.ic.o[0-9][0-9]
+*.dss
+*.computeMsgs.txt
+*.rasmap.backup
+arroyo_*/modelo/Backup/
+arroyo_*/reconstruido/
+*.aux.xml
+__pycache__/
+.venv/
