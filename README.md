@@ -41,6 +41,8 @@ Muestran la crecida cuadro por cuadro, cambian entre las dos lluvias y dan el ca
 |---|---|
 | [237.3 mm](arroyo_pana_pana/resultados/video_pana_record237.mp4) · [150 mm](arroyo_pana_pana/resultados/video_pana_P150.mp4) | [177 mm](arroyo_lebron/resultados/video_lebron_177mm.mp4) · [314 mm](arroyo_lebron/resultados/video_lebron_314mm.mp4) |
 
+También hay versión GIF de cada uno y los de La Yuca: descárgalos en la [portada](https://eliu0731.github.io/simulaciones_HECRAS/) o con los botones **Descargar MP4** y **Descargar GIF** de cada visor.
+
 Son MP4 de unos 20 segundos, con un cuadro cada 10 minutos simulados. También se descargan desde los visores y desde Colab. Para rehacerlos: `python scripts/6_video.py lebron pueblos` (necesita ffmpeg, no HEC-RAS).
 
 ## Correr en Google Colab
