@@ -26,10 +26,14 @@ En el Paña Paña las áreas cuentan solo la cuenca del arroyo. En el Lebrón cu
 
 ## Visores interactivos
 
-- [`visores/arroyo_pana_pana.html`](visores/arroyo_pana_pana.html)
-- [`visores/arroyo_lebron.html`](visores/arroyo_lebron.html)
+Se abren y se reproducen en el navegador, sin descargar nada:
 
-Muestran la crecida cuadro por cuadro, cambian entre las dos lluvias y dan el calado de cualquier punto. Descarga el archivo (botón **Download raw file** en GitHub) y ábrelo en el navegador; no necesita HEC-RAS ni instalación.
+- [Arroyo La Yuca](https://eliu0731.github.io/simulaciones_HECRAS/visores/arroyo_la_yuca.html), Santo Domingo Norte
+- [Arroyo Lebrón](https://eliu0731.github.io/simulaciones_HECRAS/visores/arroyo_lebron.html), Los Alcarrizos, La Guáyiga y Pedro Brand
+- [Arroyo Paña Paña](https://eliu0731.github.io/simulaciones_HECRAS/visores/arroyo_pana_pana.html), Hato Mayor del Rey
+- [Portada con los tres](https://eliu0731.github.io/simulaciones_HECRAS/)
+
+Muestran la crecida cuadro por cuadro, cambian entre las dos lluvias y dan el calado de cualquier punto. También funcionan sin conexión: descarga el archivo de la carpeta `visores` y ábrelo. De La Yuca solo está publicado el visor.
 
 ## Videos
 
