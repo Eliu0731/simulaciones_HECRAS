@@ -1,0 +1,18 @@
+<RASMapper>
+  <Version>2.0.0</Version>
+  <RASProjectionFilename Filename=".\Terrain\UTM19N.prj" />
+  <Geometries Checked="True" Expanded="True">
+    <Layer Name="Hondo 2D 20m" Type="RASGeometry" Checked="True" Filename=".\arroyo_hondo.g01.hdf" />
+  </Geometries>
+  <MapLayers>
+    <Layer Name="LandCover" Type="LandCoverLayer" Filename=".\LandCover\LandCover.hdf" SelectedParameterForSurfaceFillLabel="ID" />
+  </MapLayers>
+  <Terrains Checked="True" Expanded="True">
+    <Layer Name="Terreno_corregido" Type="TerrainLayer" Checked="True" Filename=".\Terrain\Terreno_corregido.hdf">
+      <ResampleMethod>near</ResampleMethod>
+      <Surface On="True" />
+    </Layer>
+  </Terrains>
+  <Units>SI Units</Units>
+  <RenderMode>sloping</RenderMode>
+</RASMapper>

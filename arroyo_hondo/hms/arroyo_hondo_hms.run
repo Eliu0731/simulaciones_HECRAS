@@ -1,0 +1,90 @@
+Run: Hondo_Abr08_283mm
+     Description: 8 abr 2026. Jardin Botanico 283.4 mm (INDOMET). Suelo humedo
+     Log File: Hondo_Abr08_283mm.log
+     DSS File: Hondo_Abr08_283mm.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Last Execution Date: 25 December 2026
+     Last Execution Time: 18:46:59
+     Basin: Hondo_Humedo
+     Precip: Met Abr08_283mm
+     Control: Abr08
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Hondo_Abr08_142mm
+     Description: 8 abr 2026. Estacion Arroyo Hondo 142 mm hasta 8:30 a.m. (INDOMET). Suelo humedo
+     Log File: Hondo_Abr08_142mm.log
+     DSS File: Hondo_Abr08_142mm.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Last Execution Date: 25 December 2026
+     Last Execution Time: 18:46:37
+     Basin: Hondo_Humedo
+     Precip: Met Abr08_142mm
+     Control: Abr08
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Hondo_May24_43mm
+     Description: 24 may 2026. Estacion Arroyo Hondo 42.7 mm de 11 a.m. a 5 p.m. (INDOMET). Suelo normal
+     Log File: Hondo_May24_43mm.log
+     DSS File: Hondo_May24_43mm.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Last Execution Date: 25 December 2026
+     Last Execution Time: 18:47:17
+     Basin: Hondo_Normal
+     Precip: Met May24_43mm
+     Control: May24
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Hondo_Ago31_80mm
+     Description: 31 ago 2026. Restos de Dolly, unos 80 mm en el Distrito Nacional (INDOMET). Horas supuestas. Suelo normal
+     Log File: Hondo_Ago31_80mm.log
+     DSS File: Hondo_Ago31_80mm.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Last Execution Date: 25 December 2026
+     Last Execution Time: 18:47:08
+     Basin: Hondo_Normal
+     Precip: Met Ago31_80mm
+     Control: Ago31
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Hondo_Oct27_90mm
+     Description: 27 oct 2026. Arroyo Hondo Viejo 90.4 mm de 8 a.m. a 5 p.m. (INDOMET). Suelo humedo
+     Log File: Hondo_Oct27_90mm.log
+     DSS File: Hondo_Oct27_90mm.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Last Execution Date: 25 December 2026
+     Last Execution Time: 18:47:25
+     Basin: Hondo_Humedo
+     Precip: Met Oct27_90mm
+     Control: Oct27
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+

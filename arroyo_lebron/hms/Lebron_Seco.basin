@@ -1,0 +1,405 @@
+Basin: Lebron_Seco
+     Description: Suelo seco (condicion I). Solo cambia el Numero de Curva respecto a Lebron (humedo).
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Version: 4.14
+     Filepath Separator: \
+     Unit System: Metric
+     Missing Flow To Zero: No
+     Enable Flow Ratio: No
+     Compute Local Flow At Junctions: No
+     Unregulated Output Required: No
+
+     Enable Sediment Routing: No
+End:
+
+Subbasin: S1
+     Description: Cabecera, brazo mayor
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Canvas X: 383130.0
+     Canvas Y: 2052382.5
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 4.4487
+     Downstream: J1_Cabecera
+
+     Discretization: None
+     File: Lebron_Seco.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 56.2
+     Initial Abstraction: 39.59
+
+     Transform: SCS
+     Lag: 43.6
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: S2
+     Description: Cabecera, brazo menor
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Canvas X: 383655.0
+     Canvas Y: 2053162.5
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 2.4795
+     Downstream: J1_Cabecera
+
+     Discretization: None
+     File: Lebron_Seco.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 61.7
+     Initial Abstraction: 31.53
+
+     Transform: SCS
+     Lag: 33.1
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: S3
+     Description: Tramo alto
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Canvas X: 385867.5
+     Canvas Y: 2052082.5
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 3.8736
+     Downstream: JA_Alto
+
+     Discretization: None
+     File: Lebron_Seco.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 62.0
+     Initial Abstraction: 31.14
+
+     Transform: SCS
+     Lag: 42.7
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: S4
+     Description: Tramo medio
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Canvas X: 387450.0
+     Canvas Y: 2051137.5
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 3.8061
+     Downstream: JB_Medio
+
+     Discretization: None
+     File: Lebron_Seco.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 60.0
+     Initial Abstraction: 33.87
+
+     Transform: SCS
+     Lag: 41.0
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: S5
+     Description: Tramo medio-bajo
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Canvas X: 389730.0
+     Canvas Y: 2050117.5
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 4.9424
+     Downstream: J2_NuevoAmanecer
+
+     Discretization: None
+     File: Lebron_Seco.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 66.3
+     Initial Abstraction: 25.82
+
+     Transform: SCS
+     Lag: 47.5
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: S6
+     Description: Canada que entra en Nuevo Amanecer
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Canvas X: 390840.0
+     Canvas Y: 2049075.0
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 3.3660
+     Downstream: J2_NuevoAmanecer
+
+     Discretization: None
+     File: Lebron_Seco.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 74.0
+     Initial Abstraction: 17.85
+
+     Transform: SCS
+     Lag: 35.2
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: S7
+     Description: Tramo final hasta el rio Isabela
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Canvas X: 392340.0
+     Canvas Y: 2050192.5
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 6.4467
+     Downstream: Salida_Isabela
+
+     Discretization: None
+     File: Lebron_Seco.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 63.8
+     Initial Abstraction: 28.82
+
+     Transform: SCS
+     Lag: 74.1
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Reach: R1
+     Description: 3272 m, pendiente 0.00736, Manning supuesto 0.08
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:12:42
+     Canvas X: 386932.5
+     Canvas Y: 2051692.5
+     From Canvas X: 384697.5
+     From Canvas Y: 2052067.5
+     Label X: 0.0
+     Label Y: 14.0
+     Downstream: JA_Alto
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 0.716
+     Muskingum x: 0.45
+     Muskingum Steps: 8
+     Channel Loss: None
+End:
+
+Reach: R2
+     Description: 3421 m, pendiente 0.00378, Manning supuesto 0.08
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Canvas X: 388252.5
+     Canvas Y: 2050162.5
+     From Canvas X: 386932.5
+     From Canvas Y: 2051692.5
+     Label X: 0.0
+     Label Y: 14.0
+     Downstream: JB_Medio
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 0.923
+     Muskingum x: 0.455
+     Muskingum Steps: 11
+     Channel Loss: None
+End:
+
+Reach: R3
+     Description: 4640 m, pendiente 0.00273, Manning supuesto 0.08
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Canvas X: 391312.5
+     Canvas Y: 2050072.5
+     From Canvas X: 388252.5
+     From Canvas Y: 2050162.5
+     Label X: 0.0
+     Label Y: 14.0
+     Downstream: J2_NuevoAmanecer
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 1.254
+     Muskingum x: 0.452
+     Muskingum Steps: 15
+     Channel Loss: None
+End:
+
+Reach: R4
+     Description: 5241 m, pendiente 0.00252, Manning supuesto 0.08
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Canvas X: 394552.5
+     Canvas Y: 2051872.5
+     From Canvas X: 391312.5
+     From Canvas Y: 2050072.5
+     Label X: 0.0
+     Label Y: 14.0
+     Downstream: Salida_Isabela
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 1.601
+     Muskingum x: 0.471
+     Muskingum Steps: 19
+     Channel Loss: None
+End:
+
+Junction: J1_Cabecera
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Canvas X: 384697.5
+     Canvas Y: 2052067.5
+     Label X: 12.0
+     Label Y: -14.0
+     Downstream: R1
+End:
+
+Junction: JA_Alto
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Canvas X: 386932.5
+     Canvas Y: 2051692.5
+     Label X: 12.0
+     Label Y: -14.0
+     Downstream: R2
+End:
+
+Junction: JB_Medio
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Canvas X: 388252.5
+     Canvas Y: 2050162.5
+     Label X: 12.0
+     Label Y: -14.0
+     Downstream: R3
+End:
+
+Junction: J2_NuevoAmanecer
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Canvas X: 391312.5
+     Canvas Y: 2050072.5
+     Label X: 12.0
+     Label Y: -14.0
+     Downstream: R4
+End:
+
+Sink: Salida_Isabela
+     Description: Entrega al rio Isabela
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Canvas X: 394552.5
+     Canvas Y: 2051872.5
+     Label X: 12.0
+     Label Y: -14.0
+End:
+
+Basin Layer Properties:
+     Element Layer:
+          Name: Icons
+          Layer shown: Yes
+     End Layer:
+End:
+
+Basin Spatial Properties:
+     Coordinate System: PROJCS["WGS 84 / UTM zone 19N",GEOGCS["WGS 84",DATUM["WGS_1984",SPHEROID["WGS 84",6378137,298.257223563,AUTHORITY["EPSG","7030"]],AUTHORITY["EPSG","6326"]],PRIMEM["Greenwich",0],UNIT["Degree",0.0174532925199433]],PROJECTION["Transverse_Mercator"],PARAMETER["latitude_of_origin",0],PARAMETER["central_meridian",-69],PARAMETER["scale_factor",0.9996],PARAMETER["false_easting",500000],PARAMETER["false_northing",0],UNIT["metre",1,AUTHORITY["EPSG","9001"]],AXIS["Easting",EAST],AXIS["Northing",NORTH]]
+End:
+
+Basin Schematic Properties:
+     Last View N: 2054550.0
+     Last View S: 2047665.0
+     Last View W: 381075.0
+     Last View E: 394875.0
+     Maximum View N: 2054550.0
+     Maximum View S: 2047665.0
+     Maximum View W: 381075.0
+     Maximum View E: 394875.0
+     Extent Method: Elements
+     Buffer: 0
+     Draw Icons: Yes
+     Draw Icon Labels: Name
+     Draw Map Objects: Yes
+     Draw Gridlines: No
+     Draw Flow Direction: No
+     Draw HillShade Layer: Yes
+     Draw Elevation Layer: Yes
+     Elevation Layer Color Palette: Gray Scale
+     Ignore Elevation Color Ramp Scale: No
+     Use Interpolated Color Ramp for Elevation Layer: Yes
+     Color Ramp Opacity Level for Elevation Layer: 33.0
+     Fix Element Locations: No
+     Fix Hydrologic Order: No
+End:

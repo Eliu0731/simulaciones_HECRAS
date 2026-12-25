@@ -2,10 +2,11 @@
 
 [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Eliu0731/simulaciones_HECRAS/blob/main/simulacion_colab.ipynb)
 
-Dos modelos 2D de lluvia directa sobre malla, listos para volver a correr en HEC-RAS 7.0:
+Tres modelos 2D de lluvia directa sobre malla para HEC-RAS 7.0 y dos proyectos de HEC-HMS 4.14:
 
 1. **Arroyo Paña Paña**, Hato Mayor del Rey.
-2. **Arroyo Lebrón**, Los Alcarrizos, La Guáyiga y Pedro Brand: inundación del 8 de abril de 2026.
+2. **Arroyo Lebrón**, Los Alcarrizos, La Guáyiga y Pedro Brand: inundación del 8 de abril de 2026. Incluye proyecto de HEC-HMS.
+3. **Arroyo Hondo**, Distrito Nacional: cuatro tormentas de 2022 a 2026. Incluye proyecto de HEC-HMS y ficha de campo. [Ver su página](arroyo_hondo/README.md).
 
 > **Resultados preliminares, sin calibrar.** Sirven para ver dónde se acumula el agua. No deben usarse para diseñar obras ni para decidir sobre viviendas.
 
@@ -21,8 +22,24 @@ Dos modelos 2D de lluvia directa sobre malla, listos para volver a correr en HEC
 | Paña Paña, plan 02 | 150 mm en 24 h | 46 m³/s | 1,043,000 m² | 492,000 m² |
 | Lebrón, plan 01 | 177 mm | 159 m³/s | 4,086,000 m² | 2,862,000 m² |
 | Lebrón, plan 02 | 314 mm | 434 m³/s | 5,480,000 m² | 4,118,000 m² |
+| Arroyo Hondo, plan 01 | 431 mm | 491 m³/s | 1,894,000 m² | 1,340,000 m² |
+| Arroyo Hondo, plan 02 | 283.4 mm | 338 m³/s | 1,640,000 m² | 1,170,000 m² |
+| Arroyo Hondo, plan 03 | 266.7 mm | 440 m³/s | 1,826,000 m² | 1,288,000 m² |
+| Arroyo Hondo, plan 04 | 90.4 mm | 69 m³/s | 909,000 m² | 612,000 m² |
 
-En el Paña Paña las áreas cuentan solo la cuenca del arroyo. En el Lebrón cuentan todo el dominio modelado.
+En el Paña Paña las áreas cuentan solo la cuenca del arroyo. En el Lebrón cuentan todo el dominio modelado. En Arroyo Hondo cuentan la zona publicada en su mapa (`zona` en `datos/dominio.json`).
+
+## Proyectos de HEC-HMS
+
+En HEC-HMS 4.14, usa **File → Open** y elige el archivo `.hms`:
+
+| Proyecto | Corridas | Caudal pico a la salida |
+|---|---|---|
+| [`arroyo_lebron/hms`](arroyo_lebron/hms) | 177 mm con suelo húmedo, normal y seco | 214, 171 y 105 m³/s |
+| | 314 mm con suelo húmedo | 412 m³/s |
+| [`arroyo_hondo/hms`](arroyo_hondo/hms) | Cinco lluvias de 2026 | Ver [su página](arroyo_hondo/README.md) |
+
+Las tormentas del Lebrón están en octubre dentro del modelo, igual que en HEC-RAS. La carpeta `comparacion` de cada proyecto tiene la gráfica y los hidrogramas en CSV. HMS y RAS calculan de forma distinta, así que sus picos no coinciden.
 
 ## Visores interactivos
 
@@ -35,7 +52,7 @@ Se abren y se reproducen en el navegador, sin descargar nada:
 - [Arroyo Paña Paña](https://eliu0731.github.io/simulaciones_HECRAS/visores/arroyo_pana_pana.html), Hato Mayor del Rey
 - [Portada con todos](https://eliu0731.github.io/simulaciones_HECRAS/)
 
-Muestran la crecida cuadro por cuadro, cambian entre las lluvias y dan el calado de cualquier punto. También funcionan sin conexión: descarga el archivo de la carpeta `visores` y ábrelo. De Arroyo Hondo, el Jaya y La Yuca solo está publicado el visor. En Arroyo Hondo las tres lluvias son medidas y el reparto por horas es un supuesto; el modelo da más altura de agua que la reportada por la prensa el 8 de abril de 2026. En el Jaya, la lluvia de 100 mm es un supuesto: el horario es el que dio la prensa para el 11 de mayo de 2024.
+Muestran la crecida cuadro por cuadro, cambian entre las lluvias y dan el calado de cualquier punto. También funcionan sin conexión: descarga el archivo de la carpeta `visores` y ábrelo. Del Jaya y La Yuca solo está publicado el visor. En Arroyo Hondo las tres lluvias son medidas y el reparto por horas es un supuesto; el modelo da más altura de agua que la reportada por la prensa el 8 de abril de 2026. En el Jaya, la lluvia de 100 mm es un supuesto: el horario es el que dio la prensa para el 11 de mayo de 2024.
 
 ## Videos
 
@@ -73,7 +90,7 @@ python scripts/4_posproceso.py pana
 python scripts/5_mapa.py pana
 ```
 
-Para el Lebrón, cambia `pana` por `lebron`. Para un solo plan: `python scripts/3_correr.py lebron 01`.
+Los scripts cubren el Paña Paña y el Lebrón; Arroyo Hondo se corre desde HEC-RAS. Para el Lebrón, cambia `pana` por `lebron`. Para un solo plan: `python scripts/3_correr.py lebron 01`.
 
 Usa `--rehacer-geometria` la primera vez y siempre que cambies el terreno, la malla o la cobertura.
 
@@ -105,11 +122,13 @@ Parten del MDT original y de `datos/dominio.json`, escriben en `<caso>/reconstru
 | `arroyo_*/modelo` | Proyecto de HEC-RAS: geometría, lluvias, planes, terreno y rugosidad |
 | `arroyo_*/resultados` | Calado y velocidad máximos (GeoTIFF de 5 m), manchas (SHP con `area_m2`), mapa, videos MP4 y `resumen.json` |
 | `visores` | Un visor interactivo por río o arroyo, cada uno en un solo archivo HTML |
-| `arroyo_*/modelo/linux` | Condiciones de cada plan para el motor de Linux |
+| `arroyo_lebron/hms`, `arroyo_hondo/hms` | Proyectos de HEC-HMS 4.14 |
+| `arroyo_hondo/ficha_campo_arroyo_hondo.pdf` | Ficha para medir puentes y alcantarillas |
+| `arroyo_{pana_pana,lebron}/modelo/linux` | Condiciones de cada plan para el motor de Linux |
 | `simulacion_colab.ipynb` | Panel para correr las simulaciones en Google Colab |
 | `scripts` | Los seis pasos, `correr_linux.py` y `casos.py`, con los parámetros |
 
-Los `.p01.hdf` y `.p02.hdf` completos no están porque superan o rozan el límite de 100 MB por archivo de GitHub. Se regeneran al correr. Coordenadas: WGS 84 / UTM 19N.
+Los `.p0x.hdf` completos no están porque superan o rozan el límite de 100 MB por archivo de GitHub. Se regeneran al correr. Coordenadas: WGS 84 / UTM 19N.
 
 ## Método
 
@@ -145,13 +164,14 @@ Con 177 mm, el modelo inunda la autopista Duarte en el km 18 y Nuevo Amanecer, e
 - Cauces: INDRHI (Lebrón) y capa nacional de hidrografía (Paña Paña).
 - Nombres y posiciones de pueblos y montañas: [GeoNames](https://www.geonames.org/), CC BY 4.0. La posición de Pedro Brand se corrigió. Ríos: INDRHI. Alturas: MDT.
 - Lluvia: [ONAMET, normales 1971–2000](https://agricultura.gob.do/wp-content/uploads/2018/10/NORMAL-1971-a-2000-de-75-estaciones-ONAMET.pdf); [INDOMET, La Guáyiga](https://inmobiliario.do/lluvias-caidas-desde-la-madrugada-de-este-martes-se-igualan-al-diluvio-del-04-de-noviembre-2022-afirma-gloria-ceballos/); [INDOMET, máximos por estación](https://n.com.do/2026/04/08/lluvias-santo-domingo-sectores-afectados-acumulados-record/).
+- Edificios de Arroyo Hondo: huellas de Microsoft Building Footprints, [ODbL](https://opendatacommons.org/licenses/odbl/).
 - Imagen de fondo de los mapas `mapa_inundacion_*.png`, de los videos y de los visores: Google Satellite.
 
 ## Licencia
 
 [MIT](LICENSE). Cubre los scripts, los modelos, los resultados y los visores de este repositorio.
 
-Los datos de terceros conservan sus propias condiciones: GEM-15, ESA WorldCover y GeoNames son CC BY 4.0 y exigen mantener su atribución, y la imagen de Google Satellite pertenece a Google y a sus proveedores. `scripts/terceros/extraer_instalador.py` viene de [ras-commander](https://github.com/gpt-cmdr/ras-commander), también MIT; su aviso está en el archivo.
+Los datos de terceros conservan sus propias condiciones: GEM-15, ESA WorldCover y GeoNames son CC BY 4.0 y exigen mantener su atribución; los edificios y los lugares de OpenStreetMap siguen la ODbL, y la imagen de Google Satellite pertenece a Google y a sus proveedores. `scripts/terceros/extraer_instalador.py` viene de [ras-commander](https://github.com/gpt-cmdr/ras-commander), también MIT; su aviso está en el archivo.
 
 ## Autor
 

@@ -1,0 +1,72 @@
+Run: Lebron_177mm
+     Description: Crecida del 8 abril 2026 (en el modelo: 8 octubre, igual que en RAS)
+     Log File: Lebron_177mm.log
+     DSS File: Lebron_177mm.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Last Execution Date: 25 December 2026
+     Last Execution Time: 00:12:45
+     Basin: Lebron
+     Precip: Met 177mm
+     Control: Evento
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Lebron_314mm
+     Description: Crecida del 8 abril 2026 (en el modelo: 8 octubre, igual que en RAS)
+     Log File: Lebron_314mm.log
+     DSS File: Lebron_314mm.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Last Execution Date: 25 December 2026
+     Last Execution Time: 00:13:07
+     Basin: Lebron
+     Precip: Met 314mm
+     Control: Evento
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Lebron_177mm_Seco
+     Description: 177 mm. Suelo seco (condicion I)
+     Log File: Lebron_177mm_Seco.log
+     DSS File: Lebron_177mm_Seco.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:20:00
+     Last Execution Date: 25 December 2026
+     Last Execution Time: 00:19:53
+     Basin: Lebron_Seco
+     Precip: Met 177mm
+     Control: Evento
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Lebron_177mm_Normal
+     Description: 177 mm. Suelo normal (condicion II)
+     Log File: Lebron_177mm_Normal.log
+     DSS File: Lebron_177mm_Normal.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:20:00
+     Last Execution Date: 25 December 2026
+     Last Execution Time: 00:19:43
+     Basin: Lebron_Normal
+     Precip: Met 177mm
+     Control: Evento
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+

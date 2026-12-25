@@ -1,0 +1,68 @@
+Meteorology: Met 177mm
+     Description: 177 mm. La Guayiga, INDOMET
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Version: 4.14
+     Unit System: Metric
+     Set Missing Data to Default: Yes
+     Precipitation Method: Specified Average
+     Air Temperature Method: None
+     Atmospheric Pressure Method: None
+     Dew Point Method: None
+     Wind Speed Method: None
+     Shortwave Radiation Method: None
+     Longwave Radiation Method: None
+     Snowmelt Method: None
+     Evapotranspiration Method: No Evapotranspiration
+     Use Basin Model: Lebron
+     Use Basin Model: Lebron_Normal
+     Use Basin Model: Lebron_Seco
+End:
+
+Precip Method Parameters: Specified Average
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Allow Depth Override: No
+End:
+
+Subbasin: S3
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Gage: Lluvia 177mm
+End:
+
+Subbasin: S4
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Gage: Lluvia 177mm
+End:
+
+Subbasin: S5
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Gage: Lluvia 177mm
+End:
+
+Subbasin: S6
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Gage: Lluvia 177mm
+End:
+
+Subbasin: S7
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Gage: Lluvia 177mm
+End:
+
+Subbasin: S1
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Gage: Lluvia 177mm
+End:
+
+Subbasin: S2
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Gage: Lluvia 177mm
+End:

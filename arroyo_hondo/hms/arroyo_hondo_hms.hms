@@ -1,0 +1,77 @@
+Project: arroyo_hondo_hms
+     Description: Arroyo Hondo, Distrito Nacional. Lluvias de 2026
+     Version: 4.14
+     Filepath Separator: \
+     DSS File Name: arroyo_hondo_hms.dss
+     Time Zone ID: America/Santo_Domingo
+End:
+
+Precipitation: Met Abr08_283mm
+     Filename: Met_Abr08_283mm.met
+     Description: 8 abr 2026. Jardin Botanico 283.4 mm (INDOMET)
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+End:
+
+Precipitation: Met Abr08_142mm
+     Filename: Met_Abr08_142mm.met
+     Description: 8 abr 2026. Estacion Arroyo Hondo 142 mm hasta 8:30 a.m. (INDOMET)
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+End:
+
+Precipitation: Met May24_43mm
+     Filename: Met_May24_43mm.met
+     Description: 24 may 2026. Estacion Arroyo Hondo 42.7 mm de 11 a.m. a 5 p.m. (INDOMET)
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+End:
+
+Precipitation: Met Ago31_80mm
+     Filename: Met_Ago31_80mm.met
+     Description: 31 ago 2026. Restos de Dolly, unos 80 mm en el Distrito Nacional (INDOMET). Horas supuestas
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+End:
+
+Precipitation: Met Oct27_90mm
+     Filename: Met_Oct27_90mm.met
+     Description: 27 oct 2026. Arroyo Hondo Viejo 90.4 mm de 8 a.m. a 5 p.m. (INDOMET)
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+End:
+
+Basin: Hondo_Humedo
+     Filename: Hondo_Humedo.basin
+     Description: Suelo humedo
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+End:
+
+Basin: Hondo_Normal
+     Filename: Hondo_Normal.basin
+     Description: Suelo normal
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+End:
+
+Control: Abr08
+     FileName: Abr08.control
+     Description: 24 h cada 5 min
+End:
+
+Control: May24
+     FileName: May24.control
+     Description: 24 h cada 5 min
+End:
+
+Control: Ago31
+     FileName: Ago31.control
+     Description: 24 h cada 5 min
+End:
+
+Control: Oct27
+     FileName: Oct27.control
+     Description: 24 h cada 5 min
+End:
+

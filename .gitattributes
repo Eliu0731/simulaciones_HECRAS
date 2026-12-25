@@ -4,3 +4,8 @@ arroyo_*/modelo/** -text
 *.dbf binary
 *.tif binary
 *.hdf binary
+arroyo_*/hms/** -text
+*.dss binary
+*.sqlite binary
+*.gpkg binary
+*.pdf binary

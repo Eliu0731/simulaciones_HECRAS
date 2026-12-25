@@ -1,0 +1,331 @@
+Basin: Hondo_Humedo
+     Description: Arroyo Hondo, suelo humedo. MDT GEM-15 corregido, 15 m. Sin calibrar.
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Version: 4.14
+     Filepath Separator: \
+     Unit System: Metric
+     Missing Flow To Zero: No
+     Enable Flow Ratio: No
+     Compute Local Flow At Junctions: No
+     Unregulated Output Required: No
+
+     Enable Sediment Routing: No
+End:
+
+Subbasin: S1
+     Description: Brazo oeste, cabecera
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Canvas X: 396870.0
+     Canvas Y: 2045617.5
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 4.0518
+     Downstream: J1_Confluencia
+
+     Discretization: None
+     File: Hondo_Humedo.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 92.6
+     Initial Abstraction: 4.06
+
+     Transform: SCS
+     Lag: 40.2
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: S2
+     Description: Brazo sur, meseta
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Canvas X: 397530.0
+     Canvas Y: 2044402.5
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 3.6146
+     Downstream: J1_Confluencia
+
+     Discretization: None
+     File: Hondo_Humedo.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 94.5
+     Initial Abstraction: 2.96
+
+     Transform: SCS
+     Lag: 28.9
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: S3
+     Description: Tramo medio hasta Cuesta Hermosa
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Canvas X: 398595.0
+     Canvas Y: 2046052.5
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 2.7891
+     Downstream: J2_CuestaHermosa
+
+     Discretization: None
+     File: Hondo_Humedo.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 92.2
+     Initial Abstraction: 4.30
+
+     Transform: SCS
+     Lag: 25.0
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: S4
+     Description: Canada que entra en Cuesta Hermosa
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Canvas X: 399870.0
+     Canvas Y: 2045212.5
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 3.8115
+     Downstream: J2_CuestaHermosa
+
+     Discretization: None
+     File: Hondo_Humedo.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 90.7
+     Initial Abstraction: 5.21
+
+     Transform: SCS
+     Lag: 33.1
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: S5
+     Description: Canada del este
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Canvas X: 401430.0
+     Canvas Y: 2045677.5
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 3.2420
+     Downstream: Salida_Isabela
+
+     Discretization: None
+     File: Hondo_Humedo.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 93.9
+     Initial Abstraction: 3.30
+
+     Transform: SCS
+     Lag: 25.3
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: S6
+     Description: Tramo final hasta el rio Isabela
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Canvas X: 400492.5
+     Canvas Y: 2046817.5
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 1.4852
+     Downstream: Salida_Isabela
+
+     Discretization: None
+     File: Hondo_Humedo.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 90.8
+     Initial Abstraction: 5.15
+
+     Transform: SCS
+     Lag: 23.5
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Reach: R1
+     Description: 2401 m, pendiente 0.00418, Manning supuesto 0.08
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Canvas X: 399952.5
+     Canvas Y: 2046622.5
+     From Canvas X: 398287.5
+     From Canvas Y: 2045677.5
+     Label X: 0.0
+     Label Y: 14.0
+     Downstream: J2_CuestaHermosa
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 0.469
+     Muskingum x: 0.450
+     Muskingum Steps: 6
+     Channel Loss: None
+End:
+
+Reach: R2
+     Description: 2777 m, pendiente 0.00152, Manning supuesto 0.08
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Canvas X: 401827.5
+     Canvas Y: 2047057.5
+     From Canvas X: 399952.5
+     From Canvas Y: 2046622.5
+     Label X: 0.0
+     Label Y: 14.0
+     Downstream: Salida_Isabela
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 0.707
+     Muskingum x: 0.348
+     Muskingum Steps: 9
+     Channel Loss: None
+End:
+
+Junction: J1_Confluencia
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Canvas X: 398287.5
+     Canvas Y: 2045677.5
+     Label X: 12.0
+     Label Y: -14.0
+     Downstream: R1
+End:
+
+Junction: J2_CuestaHermosa
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Canvas X: 399952.5
+     Canvas Y: 2046622.5
+     Label X: 12.0
+     Label Y: -14.0
+     Downstream: R2
+End:
+
+Sink: Salida_Isabela
+     Description: Entrega al rio Isabela
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Canvas X: 401827.5
+     Canvas Y: 2047057.5
+     Label X: 12.0
+     Label Y: -14.0
+End:
+
+Basin Layer Properties:
+     Element Layer:
+          Name: Icons
+          Layer shown: Yes
+     End Layer:
+     Map Layer:
+          Filename: maps\cauce.shp
+          Layer:0
+          Display name: Cauce
+          Minimum Scale: Undefined
+          Maximum Scale: Undefined
+          Layer shown: Yes
+          Properties Filename: maps\cauce3046143592026.gdr
+     End Layer:
+     Map Layer:
+          Filename: maps\subcuencas.shp
+          Layer:0
+          Display name: Subcuencas
+          Minimum Scale: Undefined
+          Maximum Scale: Undefined
+          Layer shown: Yes
+          Properties Filename: maps\subcuencas3046143592026.gdr
+     End Layer:
+End:
+
+Basin Spatial Properties:
+     Coordinate System: PROJCS["WGS 84 / UTM zone 19N",GEOGCS["WGS 84",DATUM["WGS_1984",SPHEROID["WGS 84",6378137,298.257223563,AUTHORITY["EPSG","7030"]],AUTHORITY["EPSG","6326"]],PRIMEM["Greenwich",0],UNIT["Degree",0.0174532925199433]],PROJECTION["Transverse_Mercator"],PARAMETER["latitude_of_origin",0],PARAMETER["central_meridian",-69],PARAMETER["scale_factor",0.9996],PARAMETER["false_easting",500000],PARAMETER["false_northing",0],UNIT["metre",1,AUTHORITY["EPSG","9001"]],AXIS["Easting",EAST],AXIS["Northing",NORTH]]
+End:
+
+Basin Schematic Properties:
+     Last View N: 2047665.0
+     Last View S: 2042820.0
+     Last View W: 394110.0
+     Last View E: 403170.0
+     Maximum View N: 2047665.0
+     Maximum View S: 2042820.0
+     Maximum View W: 394110.0
+     Maximum View E: 403170.0
+     Extent Method: Elements
+     Buffer: 0
+     Draw Icons: Yes
+     Draw Icon Labels: Name
+     Draw Map Objects: Yes
+     Draw Gridlines: No
+     Draw Flow Direction: No
+     Draw HillShade Layer: Yes
+     Draw Elevation Layer: Yes
+     Elevation Layer Color Palette: Gray Scale
+     Ignore Elevation Color Ramp Scale: No
+     Use Interpolated Color Ramp for Elevation Layer: Yes
+     Color Ramp Opacity Level for Elevation Layer: 33.0
+     Fix Element Locations: No
+     Fix Hydrologic Order: No
+End:

@@ -1,0 +1,1133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RunResults>
+  <RunName>Lebron_177mm</RunName>
+  <Description>Crecida del 8 abril 2026 (en el modelo: 8 octubre, igual que en RAS)</Description>
+  <ExecutionTime>25 December 2026, 00:12:45</ExecutionTime>
+  <StartTime>8 October 2026, 00:00</StartTime>
+  <EndTime>9 October 2026, 00:00</EndTime>
+  <BasinElement name="S1" type="Subbasin">
+    <ExecutionTime>25 December 2026, 00:12:45</ExecutionTime>
+    <SubbasinArea area="4.4487" units="KM2" />
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="4.4487" units="KM2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S1/FLOW//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S1/FLOW-CUMULATIVE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Incremental Precip" displayString="Precipitation" />
+        <DssFileName>Met_177mm.dss</DssFileName>
+        <DssPathname>//S1/PRECIP-INC//5MIN/MET:Met 177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Precip" displayString="Cumulative Precipitation" />
+        <DssFileName>Met_177mm.dss</DssFileName>
+        <DssPathname>//S1/PRECIP-CUM//5MIN/MET:Met 177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Infiltration" displayString="Soil Infiltration" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S1/INFILTRATION//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Excess" displayString="Excess Precipitation" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S1/PRECIP-EXCESS//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Excess" displayString="Cumulative Excess Precipitation" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S1/PRECIP-EXCESS-CUM//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Loss" displayString="Precipitation Loss" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S1/PRECIP-LOSS//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Loss" displayString="Cumulative Precipitation Loss" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S1/PRECIP-LOSS-CUM//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Direct Runoff" displayString="Direct Runoff" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S1/FLOW-DIRECT//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Baseflow" displayString="Baseflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S1/FLOW-BASE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="48.1897934" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="8 October 2026, 03:20" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="622128.4857402" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="139.8450077" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="7.1756457" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum" displayString="Minimum Direct Flow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum Time" displayString="Time of Minimum Direct Flow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Direct Flow Maximum" displayString="Maximum Direct Flow" value="48.1897934" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Maximum Time" displayString="Time of Maximum Direct Flow" value="8 October 2026, 03:20" />
+      <StatisticMeasure type="Direct Flow Volume" displayString="Direct Flow Volume" value="622128.4857402" units="M3" />
+      <StatisticMeasure type="Direct Flow Depth" displayString="Direct Flow Depth" value="139.8450077" units="MM" />
+      <StatisticMeasure type="Direct Flow Average" displayString="Direct Flow Average" value="7.1756457" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum" displayString="Minimum Baseflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum Time" displayString="Time of Minimum Baseflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Baseflow Maximum" displayString="Maximum Baseflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Baseflow Maximum Time" displayString="Time of Maximum Baseflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Baseflow Volume" displayString="Baseflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Baseflow Depth" displayString="Baseflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Baseflow Average" displayString="Baseflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Precipitation Maximum" displayString="Maximum Precipitation" value="4.5130916" units="MM" />
+      <StatisticMeasure type="Precipitation Maximum Time" displayString="Time of Maximum Precipitation" value="8 October 2026, 01:40" />
+      <StatisticMeasure type="Precipitation Total" displayString="Precipitation Total" value="177.0000000" units="MM" />
+      <StatisticMeasure type="Precipitation Volume" displayString="Precipitation Volume" value="787419.9000000" units="M3" />
+      <StatisticMeasure type="Loss Maximum" displayString="Maximum Loss" value="2.5393770" units="MM" />
+      <StatisticMeasure type="Loss Maximum Time" displayString="Time of Maximum Loss" value="8 October 2026, 01:15" />
+      <StatisticMeasure type="Loss Total" displayString="Loss Total" value="37.1549923" units="MM" />
+      <StatisticMeasure type="Loss Volume" displayString="Loss Volume" value="165291.4142598" units="M3" />
+      <StatisticMeasure type="Excess Maximum" displayString="Maximum Excess" value="3.7153930" units="MM" />
+      <StatisticMeasure type="Excess Maximum Time" displayString="Time of Maximum Excess" value="8 October 2026, 02:25" />
+      <StatisticMeasure type="Excess Total" displayString="Excess Total" value="139.8450077" units="MM" />
+      <StatisticMeasure type="Excess Volume" displayString="Excess Volume" value="622128.4857402" units="M3" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="S2" type="Subbasin">
+    <ExecutionTime>25 December 2026, 00:12:45</ExecutionTime>
+    <SubbasinArea area="2.4795" units="KM2" />
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="2.4795" units="KM2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S2/FLOW//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S2/FLOW-CUMULATIVE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Incremental Precip" displayString="Precipitation" />
+        <DssFileName>Met_177mm.dss</DssFileName>
+        <DssPathname>//S2/PRECIP-INC//5MIN/MET:Met 177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Precip" displayString="Cumulative Precipitation" />
+        <DssFileName>Met_177mm.dss</DssFileName>
+        <DssPathname>//S2/PRECIP-CUM//5MIN/MET:Met 177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Infiltration" displayString="Soil Infiltration" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S2/INFILTRATION//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Excess" displayString="Excess Precipitation" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S2/PRECIP-EXCESS//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Excess" displayString="Cumulative Excess Precipitation" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S2/PRECIP-EXCESS-CUM//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Loss" displayString="Precipitation Loss" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S2/PRECIP-LOSS//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Loss" displayString="Cumulative Precipitation Loss" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S2/PRECIP-LOSS-CUM//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Direct Runoff" displayString="Direct Runoff" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S2/FLOW-DIRECT//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Baseflow" displayString="Baseflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S2/FLOW-BASE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="29.4255716" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="8 October 2026, 03:05" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="363344.3867701" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="146.5393776" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="4.1908234" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum" displayString="Minimum Direct Flow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum Time" displayString="Time of Minimum Direct Flow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Direct Flow Maximum" displayString="Maximum Direct Flow" value="29.4255716" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Maximum Time" displayString="Time of Maximum Direct Flow" value="8 October 2026, 03:05" />
+      <StatisticMeasure type="Direct Flow Volume" displayString="Direct Flow Volume" value="363344.3867701" units="M3" />
+      <StatisticMeasure type="Direct Flow Depth" displayString="Direct Flow Depth" value="146.5393776" units="MM" />
+      <StatisticMeasure type="Direct Flow Average" displayString="Direct Flow Average" value="4.1908234" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum" displayString="Minimum Baseflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum Time" displayString="Time of Minimum Baseflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Baseflow Maximum" displayString="Maximum Baseflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Baseflow Maximum Time" displayString="Time of Maximum Baseflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Baseflow Volume" displayString="Baseflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Baseflow Depth" displayString="Baseflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Baseflow Average" displayString="Baseflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Precipitation Maximum" displayString="Maximum Precipitation" value="4.5130916" units="MM" />
+      <StatisticMeasure type="Precipitation Maximum Time" displayString="Time of Maximum Precipitation" value="8 October 2026, 01:40" />
+      <StatisticMeasure type="Precipitation Total" displayString="Precipitation Total" value="177.0000000" units="MM" />
+      <StatisticMeasure type="Precipitation Volume" displayString="Precipitation Volume" value="438871.5000000" units="M3" />
+      <StatisticMeasure type="Loss Maximum" displayString="Maximum Loss" value="2.1400857" units="MM" />
+      <StatisticMeasure type="Loss Maximum Time" displayString="Time of Maximum Loss" value="8 October 2026, 01:15" />
+      <StatisticMeasure type="Loss Total" displayString="Loss Total" value="30.4606224" units="MM" />
+      <StatisticMeasure type="Loss Volume" displayString="Loss Volume" value="75527.1132299" units="M3" />
+      <StatisticMeasure type="Excess Maximum" displayString="Maximum Excess" value="3.8667827" units="MM" />
+      <StatisticMeasure type="Excess Maximum Time" displayString="Time of Maximum Excess" value="8 October 2026, 02:25" />
+      <StatisticMeasure type="Excess Total" displayString="Excess Total" value="146.5393776" units="MM" />
+      <StatisticMeasure type="Excess Volume" displayString="Excess Volume" value="363344.3867701" units="M3" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="S3" type="Subbasin">
+    <ExecutionTime>25 December 2026, 00:12:45</ExecutionTime>
+    <SubbasinArea area="3.8736" units="KM2" />
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="3.8736" units="KM2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S3/FLOW//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S3/FLOW-CUMULATIVE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Incremental Precip" displayString="Precipitation" />
+        <DssFileName>Met_177mm.dss</DssFileName>
+        <DssPathname>//S3/PRECIP-INC//5MIN/MET:Met 177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Precip" displayString="Cumulative Precipitation" />
+        <DssFileName>Met_177mm.dss</DssFileName>
+        <DssPathname>//S3/PRECIP-CUM//5MIN/MET:Met 177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Infiltration" displayString="Soil Infiltration" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S3/INFILTRATION//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Excess" displayString="Excess Precipitation" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S3/PRECIP-EXCESS//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Excess" displayString="Cumulative Excess Precipitation" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S3/PRECIP-EXCESS-CUM//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Loss" displayString="Precipitation Loss" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S3/PRECIP-LOSS//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Loss" displayString="Cumulative Precipitation Loss" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S3/PRECIP-LOSS-CUM//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Direct Runoff" displayString="Direct Runoff" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S3/FLOW-DIRECT//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Baseflow" displayString="Baseflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S3/FLOW-BASE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="44.2650810" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="8 October 2026, 03:15" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="568756.6231457" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="146.8289506" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="6.5600533" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum" displayString="Minimum Direct Flow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum Time" displayString="Time of Minimum Direct Flow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Direct Flow Maximum" displayString="Maximum Direct Flow" value="44.2650810" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Maximum Time" displayString="Time of Maximum Direct Flow" value="8 October 2026, 03:15" />
+      <StatisticMeasure type="Direct Flow Volume" displayString="Direct Flow Volume" value="568756.6231457" units="M3" />
+      <StatisticMeasure type="Direct Flow Depth" displayString="Direct Flow Depth" value="146.8289506" units="MM" />
+      <StatisticMeasure type="Direct Flow Average" displayString="Direct Flow Average" value="6.5600533" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum" displayString="Minimum Baseflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum Time" displayString="Time of Minimum Baseflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Baseflow Maximum" displayString="Maximum Baseflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Baseflow Maximum Time" displayString="Time of Maximum Baseflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Baseflow Volume" displayString="Baseflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Baseflow Depth" displayString="Baseflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Baseflow Average" displayString="Baseflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Precipitation Maximum" displayString="Maximum Precipitation" value="4.5130916" units="MM" />
+      <StatisticMeasure type="Precipitation Maximum Time" displayString="Time of Maximum Precipitation" value="8 October 2026, 01:40" />
+      <StatisticMeasure type="Precipitation Total" displayString="Precipitation Total" value="177.0000000" units="MM" />
+      <StatisticMeasure type="Precipitation Volume" displayString="Precipitation Volume" value="685627.2000000" units="M3" />
+      <StatisticMeasure type="Loss Maximum" displayString="Maximum Loss" value="2.1216726" units="MM" />
+      <StatisticMeasure type="Loss Maximum Time" displayString="Time of Maximum Loss" value="8 October 2026, 01:15" />
+      <StatisticMeasure type="Loss Total" displayString="Loss Total" value="30.1710494" units="MM" />
+      <StatisticMeasure type="Loss Volume" displayString="Loss Volume" value="116870.5768543" units="M3" />
+      <StatisticMeasure type="Excess Maximum" displayString="Maximum Excess" value="3.8729723" units="MM" />
+      <StatisticMeasure type="Excess Maximum Time" displayString="Time of Maximum Excess" value="8 October 2026, 02:25" />
+      <StatisticMeasure type="Excess Total" displayString="Excess Total" value="146.8289506" units="MM" />
+      <StatisticMeasure type="Excess Volume" displayString="Excess Volume" value="568756.6231457" units="M3" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="S4" type="Subbasin">
+    <ExecutionTime>25 December 2026, 00:12:45</ExecutionTime>
+    <SubbasinArea area="3.8061" units="KM2" />
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="3.8061" units="KM2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S4/FLOW//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S4/FLOW-CUMULATIVE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Incremental Precip" displayString="Precipitation" />
+        <DssFileName>Met_177mm.dss</DssFileName>
+        <DssPathname>//S4/PRECIP-INC//5MIN/MET:Met 177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Precip" displayString="Cumulative Precipitation" />
+        <DssFileName>Met_177mm.dss</DssFileName>
+        <DssPathname>//S4/PRECIP-CUM//5MIN/MET:Met 177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Infiltration" displayString="Soil Infiltration" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S4/INFILTRATION//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Excess" displayString="Excess Precipitation" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S4/PRECIP-EXCESS//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Excess" displayString="Cumulative Excess Precipitation" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S4/PRECIP-EXCESS-CUM//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Loss" displayString="Precipitation Loss" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S4/PRECIP-LOSS//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Loss" displayString="Cumulative Precipitation Loss" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S4/PRECIP-LOSS-CUM//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Direct Runoff" displayString="Direct Runoff" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S4/FLOW-DIRECT//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Baseflow" displayString="Baseflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S4/FLOW-BASE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="43.1223080" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="8 October 2026, 03:15" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="549981.9698972" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="144.5001366" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="6.3435060" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum" displayString="Minimum Direct Flow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum Time" displayString="Time of Minimum Direct Flow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Direct Flow Maximum" displayString="Maximum Direct Flow" value="43.1223080" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Maximum Time" displayString="Time of Maximum Direct Flow" value="8 October 2026, 03:15" />
+      <StatisticMeasure type="Direct Flow Volume" displayString="Direct Flow Volume" value="549981.9698972" units="M3" />
+      <StatisticMeasure type="Direct Flow Depth" displayString="Direct Flow Depth" value="144.5001366" units="MM" />
+      <StatisticMeasure type="Direct Flow Average" displayString="Direct Flow Average" value="6.3435060" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum" displayString="Minimum Baseflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum Time" displayString="Time of Minimum Baseflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Baseflow Maximum" displayString="Maximum Baseflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Baseflow Maximum Time" displayString="Time of Maximum Baseflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Baseflow Volume" displayString="Baseflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Baseflow Depth" displayString="Baseflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Baseflow Average" displayString="Baseflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Precipitation Maximum" displayString="Maximum Precipitation" value="4.5130916" units="MM" />
+      <StatisticMeasure type="Precipitation Maximum Time" displayString="Time of Maximum Precipitation" value="8 October 2026, 01:40" />
+      <StatisticMeasure type="Precipitation Total" displayString="Precipitation Total" value="177.0000000" units="MM" />
+      <StatisticMeasure type="Precipitation Volume" displayString="Precipitation Volume" value="673679.7000000" units="M3" />
+      <StatisticMeasure type="Loss Maximum" displayString="Maximum Loss" value="2.2673951" units="MM" />
+      <StatisticMeasure type="Loss Maximum Time" displayString="Time of Maximum Loss" value="8 October 2026, 01:15" />
+      <StatisticMeasure type="Loss Total" displayString="Loss Total" value="32.4998634" units="MM" />
+      <StatisticMeasure type="Loss Volume" displayString="Loss Volume" value="123697.7301028" units="M3" />
+      <StatisticMeasure type="Excess Maximum" displayString="Maximum Excess" value="3.8224239" units="MM" />
+      <StatisticMeasure type="Excess Maximum Time" displayString="Time of Maximum Excess" value="8 October 2026, 02:25" />
+      <StatisticMeasure type="Excess Total" displayString="Excess Total" value="144.5001366" units="MM" />
+      <StatisticMeasure type="Excess Volume" displayString="Excess Volume" value="549981.9698972" units="M3" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="S5" type="Subbasin">
+    <ExecutionTime>25 December 2026, 00:12:45</ExecutionTime>
+    <SubbasinArea area="4.9424" units="KM2" />
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="4.9424" units="KM2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S5/FLOW//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S5/FLOW-CUMULATIVE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Incremental Precip" displayString="Precipitation" />
+        <DssFileName>Met_177mm.dss</DssFileName>
+        <DssPathname>//S5/PRECIP-INC//5MIN/MET:Met 177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Precip" displayString="Cumulative Precipitation" />
+        <DssFileName>Met_177mm.dss</DssFileName>
+        <DssPathname>//S5/PRECIP-CUM//5MIN/MET:Met 177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Infiltration" displayString="Soil Infiltration" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S5/INFILTRATION//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Excess" displayString="Excess Precipitation" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S5/PRECIP-EXCESS//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Excess" displayString="Cumulative Excess Precipitation" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S5/PRECIP-EXCESS-CUM//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Loss" displayString="Precipitation Loss" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S5/PRECIP-LOSS//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Loss" displayString="Cumulative Precipitation Loss" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S5/PRECIP-LOSS-CUM//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Direct Runoff" displayString="Direct Runoff" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S5/FLOW-DIRECT//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Baseflow" displayString="Baseflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S5/FLOW-BASE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="57.1323921" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="8 October 2026, 03:20" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="748905.8349880" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="151.5267552" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="8.6378989" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum" displayString="Minimum Direct Flow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum Time" displayString="Time of Minimum Direct Flow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Direct Flow Maximum" displayString="Maximum Direct Flow" value="57.1323921" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Maximum Time" displayString="Time of Maximum Direct Flow" value="8 October 2026, 03:20" />
+      <StatisticMeasure type="Direct Flow Volume" displayString="Direct Flow Volume" value="748905.8349880" units="M3" />
+      <StatisticMeasure type="Direct Flow Depth" displayString="Direct Flow Depth" value="151.5267552" units="MM" />
+      <StatisticMeasure type="Direct Flow Average" displayString="Direct Flow Average" value="8.6378989" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum" displayString="Minimum Baseflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum Time" displayString="Time of Minimum Baseflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Baseflow Maximum" displayString="Maximum Baseflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Baseflow Maximum Time" displayString="Time of Maximum Baseflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Baseflow Volume" displayString="Baseflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Baseflow Depth" displayString="Baseflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Baseflow Average" displayString="Baseflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Precipitation Maximum" displayString="Maximum Precipitation" value="4.5130916" units="MM" />
+      <StatisticMeasure type="Precipitation Maximum Time" displayString="Time of Maximum Precipitation" value="8 October 2026, 01:40" />
+      <StatisticMeasure type="Precipitation Total" displayString="Precipitation Total" value="177.0000000" units="MM" />
+      <StatisticMeasure type="Precipitation Volume" displayString="Precipitation Volume" value="874804.8000000" units="M3" />
+      <StatisticMeasure type="Loss Maximum" displayString="Maximum Loss" value="1.8046875" units="MM" />
+      <StatisticMeasure type="Loss Maximum Time" displayString="Time of Maximum Loss" value="8 October 2026, 01:15" />
+      <StatisticMeasure type="Loss Total" displayString="Loss Total" value="25.4732448" units="MM" />
+      <StatisticMeasure type="Loss Volume" displayString="Loss Volume" value="125898.9650120" units="M3" />
+      <StatisticMeasure type="Excess Maximum" displayString="Maximum Excess" value="3.9675143" units="MM" />
+      <StatisticMeasure type="Excess Maximum Time" displayString="Time of Maximum Excess" value="8 October 2026, 02:25" />
+      <StatisticMeasure type="Excess Total" displayString="Excess Total" value="151.5267552" units="MM" />
+      <StatisticMeasure type="Excess Volume" displayString="Excess Volume" value="748905.8349880" units="M3" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="S6" type="Subbasin">
+    <ExecutionTime>25 December 2026, 00:12:45</ExecutionTime>
+    <SubbasinArea area="3.3660" units="KM2" />
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="3.3660" units="KM2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S6/FLOW//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S6/FLOW-CUMULATIVE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Incremental Precip" displayString="Precipitation" />
+        <DssFileName>Met_177mm.dss</DssFileName>
+        <DssPathname>//S6/PRECIP-INC//5MIN/MET:Met 177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Precip" displayString="Cumulative Precipitation" />
+        <DssFileName>Met_177mm.dss</DssFileName>
+        <DssPathname>//S6/PRECIP-CUM//5MIN/MET:Met 177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Infiltration" displayString="Soil Infiltration" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S6/INFILTRATION//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Excess" displayString="Excess Precipitation" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S6/PRECIP-EXCESS//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Excess" displayString="Cumulative Excess Precipitation" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S6/PRECIP-EXCESS-CUM//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Loss" displayString="Precipitation Loss" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S6/PRECIP-LOSS//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Loss" displayString="Cumulative Precipitation Loss" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S6/PRECIP-LOSS-CUM//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Direct Runoff" displayString="Direct Runoff" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S6/FLOW-DIRECT//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Baseflow" displayString="Baseflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S6/FLOW-BASE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="42.6964848" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="8 October 2026, 03:05" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="534961.3195839" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="158.9308733" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="6.1702574" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum" displayString="Minimum Direct Flow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum Time" displayString="Time of Minimum Direct Flow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Direct Flow Maximum" displayString="Maximum Direct Flow" value="42.6964848" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Maximum Time" displayString="Time of Maximum Direct Flow" value="8 October 2026, 03:05" />
+      <StatisticMeasure type="Direct Flow Volume" displayString="Direct Flow Volume" value="534961.3195839" units="M3" />
+      <StatisticMeasure type="Direct Flow Depth" displayString="Direct Flow Depth" value="158.9308733" units="MM" />
+      <StatisticMeasure type="Direct Flow Average" displayString="Direct Flow Average" value="6.1702574" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum" displayString="Minimum Baseflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum Time" displayString="Time of Minimum Baseflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Baseflow Maximum" displayString="Maximum Baseflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Baseflow Maximum Time" displayString="Time of Maximum Baseflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Baseflow Volume" displayString="Baseflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Baseflow Depth" displayString="Baseflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Baseflow Average" displayString="Baseflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Precipitation Maximum" displayString="Maximum Precipitation" value="4.5130916" units="MM" />
+      <StatisticMeasure type="Precipitation Maximum Time" displayString="Time of Maximum Precipitation" value="8 October 2026, 01:40" />
+      <StatisticMeasure type="Precipitation Total" displayString="Precipitation Total" value="177.0000000" units="MM" />
+      <StatisticMeasure type="Precipitation Volume" displayString="Precipitation Volume" value="595782.0000000" units="M3" />
+      <StatisticMeasure type="Loss Maximum" displayString="Maximum Loss" value="1.2740573" units="MM" />
+      <StatisticMeasure type="Loss Maximum Time" displayString="Time of Maximum Loss" value="8 October 2026, 01:00" />
+      <StatisticMeasure type="Loss Total" displayString="Loss Total" value="18.0691267" units="MM" />
+      <StatisticMeasure type="Loss Volume" displayString="Loss Volume" value="60820.6804161" units="M3" />
+      <StatisticMeasure type="Excess Maximum" displayString="Maximum Excess" value="4.0937558" units="MM" />
+      <StatisticMeasure type="Excess Maximum Time" displayString="Time of Maximum Excess" value="8 October 2026, 02:25" />
+      <StatisticMeasure type="Excess Total" displayString="Excess Total" value="158.9308733" units="MM" />
+      <StatisticMeasure type="Excess Volume" displayString="Excess Volume" value="534961.3195839" units="M3" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="S7" type="Subbasin">
+    <ExecutionTime>25 December 2026, 00:12:45</ExecutionTime>
+    <SubbasinArea area="6.4467" units="KM2" />
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="6.4467" units="KM2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S7/FLOW//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S7/FLOW-CUMULATIVE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Incremental Precip" displayString="Precipitation" />
+        <DssFileName>Met_177mm.dss</DssFileName>
+        <DssPathname>//S7/PRECIP-INC//5MIN/MET:Met 177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Precip" displayString="Cumulative Precipitation" />
+        <DssFileName>Met_177mm.dss</DssFileName>
+        <DssPathname>//S7/PRECIP-CUM//5MIN/MET:Met 177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Infiltration" displayString="Soil Infiltration" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S7/INFILTRATION//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Excess" displayString="Excess Precipitation" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S7/PRECIP-EXCESS//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Excess" displayString="Cumulative Excess Precipitation" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S7/PRECIP-EXCESS-CUM//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Loss" displayString="Precipitation Loss" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S7/PRECIP-LOSS//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Loss" displayString="Cumulative Precipitation Loss" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S7/PRECIP-LOSS-CUM//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Direct Runoff" displayString="Direct Runoff" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S7/FLOW-DIRECT//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Baseflow" displayString="Baseflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//S7/FLOW-BASE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="65.4396633" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="8 October 2026, 03:55" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="959803.1151603" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="148.8828571" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="11.0703935" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum" displayString="Minimum Direct Flow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum Time" displayString="Time of Minimum Direct Flow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Direct Flow Maximum" displayString="Maximum Direct Flow" value="65.4396633" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Maximum Time" displayString="Time of Maximum Direct Flow" value="8 October 2026, 03:55" />
+      <StatisticMeasure type="Direct Flow Volume" displayString="Direct Flow Volume" value="959803.1151603" units="M3" />
+      <StatisticMeasure type="Direct Flow Depth" displayString="Direct Flow Depth" value="148.8828571" units="MM" />
+      <StatisticMeasure type="Direct Flow Average" displayString="Direct Flow Average" value="11.0703935" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum" displayString="Minimum Baseflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum Time" displayString="Time of Minimum Baseflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Baseflow Maximum" displayString="Maximum Baseflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Baseflow Maximum Time" displayString="Time of Maximum Baseflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Baseflow Volume" displayString="Baseflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Baseflow Depth" displayString="Baseflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Baseflow Average" displayString="Baseflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Precipitation Maximum" displayString="Maximum Precipitation" value="4.5130916" units="MM" />
+      <StatisticMeasure type="Precipitation Maximum Time" displayString="Time of Maximum Precipitation" value="8 October 2026, 01:40" />
+      <StatisticMeasure type="Precipitation Total" displayString="Precipitation Total" value="177.0000000" units="MM" />
+      <StatisticMeasure type="Precipitation Volume" displayString="Precipitation Volume" value="1141065.9000000" units="M3" />
+      <StatisticMeasure type="Loss Maximum" displayString="Maximum Loss" value="1.9866804" units="MM" />
+      <StatisticMeasure type="Loss Maximum Time" displayString="Time of Maximum Loss" value="8 October 2026, 01:15" />
+      <StatisticMeasure type="Loss Total" displayString="Loss Total" value="28.1171429" units="MM" />
+      <StatisticMeasure type="Loss Volume" displayString="Loss Volume" value="181262.7848397" units="M3" />
+      <StatisticMeasure type="Excess Maximum" displayString="Maximum Excess" value="3.9155130" units="MM" />
+      <StatisticMeasure type="Excess Maximum Time" displayString="Time of Maximum Excess" value="8 October 2026, 02:25" />
+      <StatisticMeasure type="Excess Total" displayString="Excess Total" value="148.8828571" units="MM" />
+      <StatisticMeasure type="Excess Volume" displayString="Excess Volume" value="959803.1151603" units="M3" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="R1" type="Reach">
+    <ExecutionTime>25 December 2026, 00:12:45</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="6.9282" units="KM2" />
+    <FlowLink upstreamName="J1_Cabecera" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//R1/FLOW//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//R1/FLOW-CUMULATIVE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//R1/FLOW-COMBINE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="77.0546248" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="8 October 2026, 03:15" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="985472.8725103" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="142.2408234" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="11.3664691" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="76.8013007" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="8 October 2026, 04:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="985472.8725103" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="142.2408234" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="11.3664691" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="R2" type="Reach">
+    <ExecutionTime>25 December 2026, 00:12:45</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="10.8018" units="KM2" />
+    <FlowLink upstreamName="JA_Alto" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//R2/FLOW//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//R2/FLOW-CUMULATIVE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//R2/FLOW-COMBINE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="116.3725268" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="8 October 2026, 03:50" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="1554229.4956560" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="143.8861575" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="17.9265224" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="116.1202559" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="8 October 2026, 04:45" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="1554229.4956560" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="143.8861575" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="17.9265224" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="R3" type="Reach">
+    <ExecutionTime>25 December 2026, 00:12:45</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="14.6079" units="KM2" />
+    <FlowLink upstreamName="JB_Medio" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//R3/FLOW//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//R3/FLOW-CUMULATIVE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//R3/FLOW-COMBINE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="145.2194042" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="8 October 2026, 04:35" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="2104211.4655532" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="144.0461302" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="24.2700284" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="144.8382345" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="8 October 2026, 05:50" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="2104211.4655532" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="144.0461302" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="24.2700284" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="R4" type="Reach">
+    <ExecutionTime>25 December 2026, 00:12:45</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="22.9163" units="KM2" />
+    <FlowLink upstreamName="J2_NuevoAmanecer" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//R4/FLOW//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//R4/FLOW-CUMULATIVE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//R4/FLOW-COMBINE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="190.7323446" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="8 October 2026, 05:40" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="3388078.6201251" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="147.8457962" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="39.0781848" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="190.4358657" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="8 October 2026, 07:20" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="3388078.6201251" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="147.8457962" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="39.0781848" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="J1_Cabecera" type="Junction">
+    <ExecutionTime>25 December 2026, 00:12:45</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="6.9282" units="KM2" />
+    <FlowLink upstreamName="S1" />
+    <FlowLink upstreamName="S2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//J1_Cabecera/FLOW//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//J1_Cabecera/FLOW-CUMULATIVE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//J1_Cabecera/FLOW-COMBINE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="77.0546248" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="8 October 2026, 03:15" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="985472.8725103" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="142.2408234" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="11.3664691" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="77.0546248" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="8 October 2026, 03:15" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="985472.8725103" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="142.2408234" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="11.3664691" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="JA_Alto" type="Junction">
+    <ExecutionTime>25 December 2026, 00:12:45</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="10.8018" units="KM2" />
+    <FlowLink upstreamName="S3" />
+    <FlowLink upstreamName="R1" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//JA_Alto/FLOW//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//JA_Alto/FLOW-CUMULATIVE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//JA_Alto/FLOW-COMBINE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="116.3725268" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="8 October 2026, 03:50" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="1554229.4956560" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="143.8861575" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="17.9265224" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="116.3725268" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="8 October 2026, 03:50" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="1554229.4956560" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="143.8861575" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="17.9265224" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="JB_Medio" type="Junction">
+    <ExecutionTime>25 December 2026, 00:12:45</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="14.6079" units="KM2" />
+    <FlowLink upstreamName="S4" />
+    <FlowLink upstreamName="R2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//JB_Medio/FLOW//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//JB_Medio/FLOW-CUMULATIVE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//JB_Medio/FLOW-COMBINE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="145.2194042" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="8 October 2026, 04:35" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="2104211.4655532" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="144.0461302" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="24.2700284" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="145.2194042" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="8 October 2026, 04:35" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="2104211.4655532" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="144.0461302" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="24.2700284" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="J2_NuevoAmanecer" type="Junction">
+    <ExecutionTime>25 December 2026, 00:12:45</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="22.9163" units="KM2" />
+    <FlowLink upstreamName="S5" />
+    <FlowLink upstreamName="S6" />
+    <FlowLink upstreamName="R3" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//J2_NuevoAmanecer/FLOW//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//J2_NuevoAmanecer/FLOW-CUMULATIVE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//J2_NuevoAmanecer/FLOW-COMBINE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="190.7323446" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="8 October 2026, 05:40" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="3388078.6201251" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="147.8457962" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="39.0781848" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="190.7323446" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="8 October 2026, 05:40" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="3388078.6201251" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="147.8457962" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="39.0781848" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="Salida_Isabela" type="Sink">
+    <ExecutionTime>25 December 2026, 00:12:45</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="29.3630" units="KM2" />
+    <FlowLink upstreamName="S7" />
+    <FlowLink upstreamName="R4" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//Salida_Isabela/FLOW//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//Salida_Isabela/FLOW-CUMULATIVE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>Lebron_177mm.dss</DssFileName>
+        <DssPathname>//Salida_Isabela/FLOW-COMBINE//5MIN/RUN:Lebron_177mm/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="213.8865043" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="8 October 2026, 07:05" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="4347881.7352854" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="148.0734848" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="50.1485783" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 October 2026, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="213.8865043" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="8 October 2026, 07:05" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="4347881.7352854" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="148.0734848" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="50.1485783" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+</RunResults>
+

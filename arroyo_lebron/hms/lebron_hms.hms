@@ -1,0 +1,48 @@
+Project: lebron_hms
+     Description: Arroyo Lebron, crecida del 8 de abril de 2026
+     Version: 4.14
+     Filepath Separator: \
+     DSS File Name: lebron_hms.dss
+     Time Zone ID: America/Santo_Domingo
+End:
+
+Precipitation: Met 177mm
+     Filename: Met_177mm.met
+     Description: 177 mm. La Guayiga, INDOMET
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+End:
+
+Precipitation: Met 314mm
+     Filename: Met_314mm.met
+     Description: 314 mm. Ensanche Julieta, INDOMET. Caso extremo
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+End:
+
+Basin: Lebron
+     Filename: Lebron.basin
+     Description: Cuenca del arroyo Lebron
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:12:42
+End:
+
+Basin: Lebron_Seco
+     Filename: Lebron_Seco.basin
+     Description: Suelo seco (condicion I)
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:20:00
+End:
+
+Basin: Lebron_Normal
+     Filename: Lebron_Normal.basin
+     Description: Suelo normal (condicion II)
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:20:00
+End:
+
+Control: Evento
+     FileName: Evento.control
+     Description: Crecida del 8 abril 2026 (en el modelo: 8 octubre, igual que en RAS)
+End:
+

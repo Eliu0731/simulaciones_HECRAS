@@ -1,0 +1,73 @@
+Gage Manager: lebron_hms
+     Gage Manager: lebron_hms
+     Version: 4.14
+     Filepath Separator: \
+End: 
+
+Gage: Lluvia 177mm
+     Gage: Lluvia 177mm
+     Gage Type: Precipitation
+     Description: La Guayiga, INDOMET. Reparto por horas supuesto. Crecida del 8 abril 2026 (en el modelo: 8 octubre, igual que en RAS)
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Reference Height Units: Meters
+     Reference Height: 10.0
+     Data Source Type: External DSS
+     Filename: lebron_datos.dss
+     Pathname: /LEBRON/LLUVIA 177MM/PRECIP-INC//15Minute/INDOMET/
+     Variant: Variant-1
+       Start Time: 8 October 2026, 00:00
+       End Time: 9 October 2026, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: RAS2D 314mm
+     Gage: RAS2D 314mm
+     Gage Type: Flow
+     Description: Caudal simulado en HEC-RAS 2D hacia el Isabela. NO es una medicion
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Reference Height Units: Meters
+     Reference Height: 10.0
+     Data Source Type: External DSS
+     Filename: lebron_datos.dss
+     Pathname: /LEBRON/RAS2D 314MM/FLOW//10Minute/HEC-RAS/
+     Variant: Variant-1
+       Start Time: 8 October 2026, 00:00
+       End Time: 9 October 2026, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Lluvia 314mm
+     Gage: Lluvia 314mm
+     Gage Type: Precipitation
+     Description: Ensanche Julieta, INDOMET. Caso extremo. Reparto por horas supuesto. Crecida del 8 abril 2026 (en el modelo: 8 octubre, igual que en RAS)
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Reference Height Units: Meters
+     Reference Height: 10.0
+     Data Source Type: External DSS
+     Filename: lebron_datos.dss
+     Pathname: /LEBRON/LLUVIA 314MM/PRECIP-INC//15Minute/INDOMET/
+     Variant: Variant-1
+       Start Time: 8 October 2026, 00:00
+       End Time: 9 October 2026, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: RAS2D 177mm
+     Gage: RAS2D 177mm
+     Gage Type: Flow
+     Description: Caudal simulado en HEC-RAS 2D hacia el Isabela. NO es una medicion
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 00:06:44
+     Reference Height Units: Meters
+     Reference Height: 10.0
+     Data Source Type: External DSS
+     Filename: lebron_datos.dss
+     Pathname: /LEBRON/RAS2D 177MM/FLOW//10Minute/HEC-RAS/
+     Variant: Variant-1
+       Start Time: 8 October 2026, 00:00
+       End Time: 9 October 2026, 00:00
+     End Variant: Variant-1
+End: 

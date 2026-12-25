@@ -1,0 +1,107 @@
+Gage Manager: arroyo_hondo_hms
+     Gage Manager: arroyo_hondo_hms
+     Version: 4.14
+     Filepath Separator: \
+End: 
+
+Gage: Lluvia Abr08_142mm
+     Gage: Lluvia Abr08_142mm
+     Gage Type: Precipitation
+     Description: 8 abr 2026. Estacion Arroyo Hondo 142 mm hasta 8:30 a.m. (INDOMET). Reparto por horas supuesto
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Reference Height Units: Meters
+     Reference Height: 10.0
+     Data Source Type: External DSS
+     Filename: hondo_datos.dss
+     Pathname: /HONDO/LLUVIA ABR08_142MM/PRECIP-INC//15Minute/INDOMET/
+     Variant: Variant-1
+       Start Time: 8 April 2026, 00:00
+       End Time: 9 April 2026, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: RAS2D Abr08_283mm
+     Gage: RAS2D Abr08_283mm
+     Gage Type: Flow
+     Description: Caudal simulado en HEC-RAS 2D hacia el Isabela. NO es una medicion
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Reference Height Units: Meters
+     Reference Height: 10.0
+     Data Source Type: External DSS
+     Filename: hondo_datos.dss
+     Pathname: /HONDO/RAS2D ABR08 283MM/FLOW//10Minute/HEC-RAS/
+     Variant: Variant-1
+       Start Time: 8 April 2026, 00:00
+       End Time: 9 April 2026, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Lluvia Oct27_90mm
+     Gage: Lluvia Oct27_90mm
+     Gage Type: Precipitation
+     Description: 27 oct 2026. Arroyo Hondo Viejo 90.4 mm de 8 a.m. a 5 p.m. (INDOMET). Reparto por horas supuesto
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Reference Height Units: Meters
+     Reference Height: 10.0
+     Data Source Type: External DSS
+     Filename: hondo_datos.dss
+     Pathname: /HONDO/LLUVIA OCT27_90MM/PRECIP-INC//15Minute/INDOMET/
+     Variant: Variant-1
+       Start Time: 27 October 2026, 06:00
+       End Time: 28 October 2026, 06:00
+     End Variant: Variant-1
+End: 
+
+Gage: Lluvia Abr08_283mm
+     Gage: Lluvia Abr08_283mm
+     Gage Type: Precipitation
+     Description: 8 abr 2026. Jardin Botanico 283.4 mm (INDOMET). Reparto por horas supuesto
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Reference Height Units: Meters
+     Reference Height: 10.0
+     Data Source Type: External DSS
+     Filename: hondo_datos.dss
+     Pathname: /HONDO/LLUVIA ABR08_283MM/PRECIP-INC//15Minute/INDOMET/
+     Variant: Variant-1
+       Start Time: 8 April 2026, 00:00
+       End Time: 9 April 2026, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Lluvia May24_43mm
+     Gage: Lluvia May24_43mm
+     Gage Type: Precipitation
+     Description: 24 may 2026. Estacion Arroyo Hondo 42.7 mm de 11 a.m. a 5 p.m. (INDOMET). Reparto por horas supuesto
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Reference Height Units: Meters
+     Reference Height: 10.0
+     Data Source Type: External DSS
+     Filename: hondo_datos.dss
+     Pathname: /HONDO/LLUVIA MAY24_43MM/PRECIP-INC//15Minute/INDOMET/
+     Variant: Variant-1
+       Start Time: 24 May 2026, 06:00
+       End Time: 25 May 2026, 06:00
+     End Variant: Variant-1
+End: 
+
+Gage: Lluvia Ago31_80mm
+     Gage: Lluvia Ago31_80mm
+     Gage Type: Precipitation
+     Description: 31 ago 2026. Restos de Dolly, unos 80 mm en el Distrito Nacional (INDOMET). Horas supuestas. Reparto por horas supuesto
+     Last Modified Date: 25 December 2026
+     Last Modified Time: 14:44:47
+     Reference Height Units: Meters
+     Reference Height: 10.0
+     Data Source Type: External DSS
+     Filename: hondo_datos.dss
+     Pathname: /HONDO/LLUVIA AGO31_80MM/PRECIP-INC//15Minute/INDOMET/
+     Variant: Variant-1
+       Start Time: 31 August 2026, 18:00
+       End Time: 1 September 2026, 18:00
+     End Variant: Variant-1
+End: 
