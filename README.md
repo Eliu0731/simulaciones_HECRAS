@@ -28,13 +28,14 @@ En el Paña Paña las áreas cuentan solo la cuenca del arroyo. En el Lebrón cu
 
 Se abren y se reproducen en el navegador, sin descargar nada:
 
+- [Arroyo Hondo](https://eliu0731.github.io/simulaciones_HECRAS/visores/arroyo_hondo.html), Distrito Nacional
 - [Río Jaya](https://eliu0731.github.io/simulaciones_HECRAS/visores/rio_jaya.html), San Francisco de Macorís
 - [Arroyo La Yuca](https://eliu0731.github.io/simulaciones_HECRAS/visores/arroyo_la_yuca.html), Santo Domingo Norte
 - [Arroyo Lebrón](https://eliu0731.github.io/simulaciones_HECRAS/visores/arroyo_lebron.html), Los Alcarrizos, La Guáyiga y Pedro Brand
 - [Arroyo Paña Paña](https://eliu0731.github.io/simulaciones_HECRAS/visores/arroyo_pana_pana.html), Hato Mayor del Rey
 - [Portada con todos](https://eliu0731.github.io/simulaciones_HECRAS/)
 
-Muestran la crecida cuadro por cuadro, cambian entre las dos lluvias y dan el calado de cualquier punto. También funcionan sin conexión: descarga el archivo de la carpeta `visores` y ábrelo. Del Jaya y La Yuca solo está publicado el visor. En el Jaya, la lluvia de 100 mm es un supuesto: el horario es el que dio la prensa para el 11 de mayo de 2024.
+Muestran la crecida cuadro por cuadro, cambian entre las lluvias y dan el calado de cualquier punto. También funcionan sin conexión: descarga el archivo de la carpeta `visores` y ábrelo. De Arroyo Hondo, el Jaya y La Yuca solo está publicado el visor. En Arroyo Hondo las tres lluvias son medidas y el reparto por horas es un supuesto; el modelo da más altura de agua que la reportada por la prensa el 8 de abril de 2026. En el Jaya, la lluvia de 100 mm es un supuesto: el horario es el que dio la prensa para el 11 de mayo de 2024.
 
 ## Videos
 
@@ -42,7 +43,7 @@ Muestran la crecida cuadro por cuadro, cambian entre las dos lluvias y dan el ca
 |---|---|
 | [237.3 mm](arroyo_pana_pana/resultados/video_pana_record237.mp4) · [150 mm](arroyo_pana_pana/resultados/video_pana_P150.mp4) | [177 mm](arroyo_lebron/resultados/video_lebron_177mm.mp4) · [314 mm](arroyo_lebron/resultados/video_lebron_314mm.mp4) |
 
-También hay versión GIF de cada uno, y están los del Jaya y La Yuca: descárgalos en la [portada](https://eliu0731.github.io/simulaciones_HECRAS/) o con los botones **Descargar MP4** y **Descargar GIF** de cada visor.
+También hay versión GIF de cada uno, y están los de Arroyo Hondo, el Jaya y La Yuca: descárgalos en la [portada](https://eliu0731.github.io/simulaciones_HECRAS/) o con los botones **Descargar MP4** y **Descargar GIF** de cada visor.
 
 Son MP4 de unos 20 segundos, con un cuadro cada 10 minutos simulados. También se descargan desde los visores y desde Colab. Para rehacerlos: `python scripts/6_video.py lebron pueblos` (necesita ffmpeg, no HEC-RAS).
 
